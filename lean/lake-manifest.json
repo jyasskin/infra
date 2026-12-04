@@ -1,0 +1,14 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "Bikeshed2Lean",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../../bikeshed2lean/lean",
+   "copy": false,
+   "configFile": "lakefile.toml"}],
+ "name": "Infra",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

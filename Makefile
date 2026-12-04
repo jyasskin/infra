@@ -23,3 +23,34 @@ local: infra.bs
 deploy: infra.bs
 	curl --remote-name --fail https://resources.whatwg.org/build/deploy.sh
 	bash ./deploy.sh
+
+LAKE ?= lake
+BIKESHED ?= bikeshed
+BIKESHED2LEAN ?= bikeshed2lean
+GENERATED ?= lean/Infra/Generated.lean
+MANIFEST ?= lean/infra.lean-manifest.json
+
+.PHONY: generate check-generated verify-proof check
+generate: infra.bs
+	$(BIKESHED2LEAN) \
+		--input infra.bs \
+		--output $(GENERATED) \
+		--manifest-out $(MANIFEST) \
+		--text-macro "COMMIT-SHA LOCAL-COPY"
+
+check-generated: infra.bs
+	$(BIKESHED2LEAN) \
+		--input infra.bs \
+		--output $(GENERATED) \
+		--manifest-out $(MANIFEST) \
+		--text-macro "COMMIT-SHA LOCAL-COPY" \
+		--check
+
+verify-proof: check-generated
+	$(LAKE) --dir lean build 2>&1 | tee /tmp/infra-lake-build.log && ! grep -E '^warning: (Infra/|Infra\.lean|VerifyAxioms\.lean|InfraTests\.lean)' /tmp/infra-lake-build.log && rm -f /tmp/infra-lake-build.log
+	$(LAKE) --dir lean env lean lean/VerifyAxioms.lean > /tmp/infra-verify-axioms.out && cat /tmp/infra-verify-axioms.out && ! grep -qE 'sorryAx|Lean\.ofReduceBool' /tmp/infra-verify-axioms.out && rm -f /tmp/infra-verify-axioms.out
+	$(LAKE) --dir lean exe infra_tests
+	! grep -rnE '\b(sorry|admit|native_decide|partial)\b' lean/Infra/ lean/Infra.lean lean/VerifyAxioms.lean lean/InfraTests.lean
+	$(BIKESHED) --no-update --die-on warning --print plain spec infra.bs /tmp/infra-verify-proof.html --md-Text-Macro="COMMIT-SHA LOCAL-COPY" && rm -f /tmp/infra-verify-proof.html
+
+check: verify-proof

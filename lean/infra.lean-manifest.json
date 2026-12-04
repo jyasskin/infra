@@ -1,0 +1,6868 @@
+{
+  "schema_version": 1,
+  "spec": "infra",
+  "base_urls": [
+    "https://infra.spec.whatwg.org/"
+  ],
+  "module": "Infra.Generated",
+  "namespace": "Infra",
+  "imports": [
+    "Bikeshed2Lean",
+    "Infra.Manual"
+  ],
+  "symbols": {
+    "is": {
+      "spec": "infra",
+      "id": "is",
+      "old_ids": [],
+      "link_texts": [
+        "is",
+        "identical to"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isIdentical",
+      "local_name": "isIdentical",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.isIdentical",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.isIdentical"
+      }
+    },
+    "equality": {
+      "spec": "infra",
+      "id": "equality",
+      "old_ids": [],
+      "link_texts": [
+        "equality"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isEqual",
+      "local_name": "isEqual",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.isEqual",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.isEqual"
+      }
+    },
+    "equal": {
+      "spec": "infra",
+      "id": "equal",
+      "old_ids": [],
+      "link_texts": [
+        "equals",
+        "equal"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isEqual",
+      "local_name": "isEqual",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.isEqual",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.isEqual"
+      }
+    },
+    "boolean": {
+      "spec": "infra",
+      "id": "boolean",
+      "old_ids": [],
+      "link_texts": [
+        "boolean"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Bool",
+      "local_name": "Bool",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Bool",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Bool"
+      }
+    },
+    "8-bit-unsigned-integer": {
+      "spec": "infra",
+      "id": "8-bit-unsigned-integer",
+      "old_ids": [],
+      "link_texts": [
+        "8-bit unsigned integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "UInt8",
+      "local_name": "UInt8",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "UInt8",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "UInt8"
+      }
+    },
+    "16-bit-unsigned-integer": {
+      "spec": "infra",
+      "id": "16-bit-unsigned-integer",
+      "old_ids": [],
+      "link_texts": [
+        "16-bit unsigned integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "UInt16",
+      "local_name": "UInt16",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "UInt16",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "UInt16"
+      }
+    },
+    "32-bit-unsigned-integer": {
+      "spec": "infra",
+      "id": "32-bit-unsigned-integer",
+      "old_ids": [],
+      "link_texts": [
+        "32-bit unsigned integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "UInt32",
+      "local_name": "UInt32",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "UInt32",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "UInt32"
+      }
+    },
+    "64-bit-unsigned-integer": {
+      "spec": "infra",
+      "id": "64-bit-unsigned-integer",
+      "old_ids": [],
+      "link_texts": [
+        "64-bit unsigned integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "UInt64",
+      "local_name": "UInt64",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "UInt64",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "UInt64"
+      }
+    },
+    "128-bit-unsigned-integer": {
+      "spec": "infra",
+      "id": "128-bit-unsigned-integer",
+      "old_ids": [],
+      "link_texts": [
+        "128-bit unsigned integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.UInt128",
+      "local_name": "UInt128",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.UInt128",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.UInt128"
+      }
+    },
+    "8-bit-signed-integer": {
+      "spec": "infra",
+      "id": "8-bit-signed-integer",
+      "old_ids": [],
+      "link_texts": [
+        "8-bit signed integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Int8",
+      "local_name": "Int8",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Int8",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Int8"
+      }
+    },
+    "16-bit-signed-integer": {
+      "spec": "infra",
+      "id": "16-bit-signed-integer",
+      "old_ids": [],
+      "link_texts": [
+        "16-bit signed integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Int16",
+      "local_name": "Int16",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Int16",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Int16"
+      }
+    },
+    "32-bit-signed-integer": {
+      "spec": "infra",
+      "id": "32-bit-signed-integer",
+      "old_ids": [],
+      "link_texts": [
+        "32-bit signed integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Int32",
+      "local_name": "Int32",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Int32",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Int32"
+      }
+    },
+    "64-bit-signed-integer": {
+      "spec": "infra",
+      "id": "64-bit-signed-integer",
+      "old_ids": [],
+      "link_texts": [
+        "64-bit signed integer"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Int64",
+      "local_name": "Int64",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Int64",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Int64"
+      }
+    },
+    "byte": {
+      "spec": "infra",
+      "id": "byte",
+      "old_ids": [],
+      "link_texts": [
+        "byte"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "UInt8",
+      "local_name": "UInt8",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "UInt8",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "UInt8"
+      }
+    },
+    "byte-value": {
+      "spec": "infra",
+      "id": "byte-value",
+      "old_ids": [],
+      "link_texts": [
+        "value"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "byte"
+      ],
+      "lean_name": "Infra.byteValue",
+      "local_name": "byteValue",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.byteValue",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.byteValue"
+      }
+    },
+    "ascii-byte": {
+      "spec": "infra",
+      "id": "ascii-byte",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII byte"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIByte",
+      "local_name": "isASCIIByte",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "UInt8 \u2192 Bool",
+      "params": [
+        {
+          "name": "b",
+          "type": "UInt8"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIByte"
+      },
+      "unit_meta": {
+        "range": [
+          0,
+          127
+        ]
+      }
+    },
+    "byte-sequence": {
+      "spec": "infra",
+      "id": "byte-sequence",
+      "old_ids": [],
+      "link_texts": [
+        "byte sequence"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.ByteSequence",
+      "local_name": "ByteSequence",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.ByteSequence",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.ByteSequence"
+      }
+    },
+    "byte-sequence-length": {
+      "spec": "infra",
+      "id": "byte-sequence-length",
+      "old_ids": [],
+      "link_texts": [
+        "length"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "byte sequence"
+      ],
+      "lean_name": "Infra.byteSequenceLength",
+      "local_name": "byteSequenceLength",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.byteSequenceLength",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.byteSequenceLength"
+      }
+    },
+    "byte-lowercase": {
+      "spec": "infra",
+      "id": "byte-lowercase",
+      "old_ids": [],
+      "link_texts": [
+        "byte-lowercase"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.byteLowercase",
+      "local_name": "byteLowercase",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ByteSequence \u2192 ByteSequence",
+      "params": [
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "ByteSequence",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": "Infra.byteLower",
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-elem-fn": "byteLower",
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.byteLowercase"
+      }
+    },
+    "byte-uppercase": {
+      "spec": "infra",
+      "id": "byte-uppercase",
+      "old_ids": [],
+      "link_texts": [
+        "byte-uppercase"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.byteUppercase",
+      "local_name": "byteUppercase",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ByteSequence \u2192 ByteSequence",
+      "params": [
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "ByteSequence",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": "Infra.byteUpper",
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-elem-fn": "byteUpper",
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.byteUppercase"
+      }
+    },
+    "byte-case-insensitive": {
+      "spec": "infra",
+      "id": "byte-case-insensitive",
+      "old_ids": [],
+      "link_texts": [
+        "byte-case-insensitive"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isByteCaseInsensitive",
+      "local_name": "isByteCaseInsensitive",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "ByteSequence \u2192 ByteSequence \u2192 Bool",
+      "params": [
+        {
+          "name": "A",
+          "type": "ByteSequence"
+        },
+        {
+          "name": "B",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isByteCaseInsensitive"
+      }
+    },
+    "byte-sequence-prefix": {
+      "spec": "infra",
+      "id": "byte-sequence-prefix",
+      "old_ids": [],
+      "link_texts": [
+        "prefix"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "byte sequence"
+      ],
+      "lean_name": "Infra.isByteSequencePrefix",
+      "local_name": "isByteSequencePrefix",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ByteSequence \u2192 ByteSequence \u2192 Bool",
+      "params": [
+        {
+          "name": "potentialPrefix",
+          "type": "ByteSequence"
+        },
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isByteSequencePrefix"
+      }
+    },
+    "byte-sequence-starts-with": {
+      "spec": "infra",
+      "id": "byte-sequence-starts-with",
+      "old_ids": [],
+      "link_texts": [
+        "starts with",
+        "start with"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "byte sequence"
+      ],
+      "lean_name": "Infra.byteSequenceStartsWith",
+      "local_name": "byteSequenceStartsWith",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "ByteSequence \u2192 ByteSequence \u2192 Bool",
+      "params": [
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        },
+        {
+          "name": "potentialPrefix",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.byteSequenceStartsWith"
+      }
+    },
+    "byte-less-than": {
+      "spec": "infra",
+      "id": "byte-less-than",
+      "old_ids": [],
+      "link_texts": [
+        "byte less than"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isByteLessThan",
+      "local_name": "isByteLessThan",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ByteSequence \u2192 ByteSequence \u2192 Bool",
+      "params": [
+        {
+          "name": "a",
+          "type": "ByteSequence"
+        },
+        {
+          "name": "b",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isByteLessThan"
+      }
+    },
+    "isomorphic-decode": {
+      "spec": "infra",
+      "id": "isomorphic-decode",
+      "old_ids": [],
+      "link_texts": [
+        "isomorphic decode"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isomorphicDecode",
+      "local_name": "isomorphicDecode",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ByteSequence \u2192 IsomorphicString",
+      "params": [
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        }
+      ],
+      "return_type": "IsomorphicString",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isomorphicDecode",
+        "data-lean-ret": "IsomorphicString"
+      }
+    },
+    "code-point": {
+      "spec": "infra",
+      "id": "code-point",
+      "old_ids": [],
+      "link_texts": [
+        "code point",
+        "character"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.CodePoint",
+      "local_name": "CodePoint",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.CodePoint",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.CodePoint"
+      }
+    },
+    "code-point-value": {
+      "spec": "infra",
+      "id": "code-point-value",
+      "old_ids": [],
+      "link_texts": [
+        "value"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "code point"
+      ],
+      "lean_name": "Infra.codePointValue",
+      "local_name": "codePointValue",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.codePointValue",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.codePointValue"
+      }
+    },
+    "leading-surrogate": {
+      "spec": "infra",
+      "id": "leading-surrogate",
+      "old_ids": [],
+      "link_texts": [
+        "leading surrogate"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isLeadingSurrogate",
+      "local_name": "isLeadingSurrogate",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isLeadingSurrogate",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          55296,
+          56319
+        ]
+      }
+    },
+    "trailing-surrogate": {
+      "spec": "infra",
+      "id": "trailing-surrogate",
+      "old_ids": [],
+      "link_texts": [
+        "trailing surrogate"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isTrailingSurrogate",
+      "local_name": "isTrailingSurrogate",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isTrailingSurrogate",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          56320,
+          57343
+        ]
+      }
+    },
+    "surrogate": {
+      "spec": "infra",
+      "id": "surrogate",
+      "old_ids": [],
+      "link_texts": [
+        "surrogate"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isSurrogate",
+      "local_name": "isSurrogate",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isSurrogate",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "scalar-value": {
+      "spec": "infra",
+      "id": "scalar-value",
+      "old_ids": [],
+      "link_texts": [
+        "scalar value"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isScalarValue",
+      "local_name": "isScalarValue",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isScalarValue",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)",
+        "data-lean-value-type": "Char"
+      },
+      "value_type": "Char"
+    },
+    "noncharacter": {
+      "spec": "infra",
+      "id": "noncharacter",
+      "old_ids": [],
+      "link_texts": [
+        "noncharacter"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isNoncharacter",
+      "local_name": "isNoncharacter",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isNoncharacter",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-code-point": {
+      "spec": "infra",
+      "id": "ascii-code-point",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII code point"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIICodePoint",
+      "local_name": "isASCIICodePoint",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIICodePoint",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          0,
+          127
+        ]
+      }
+    },
+    "ascii-tab-or-newline": {
+      "spec": "infra",
+      "id": "ascii-tab-or-newline",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII tab or newline",
+        "ASCII tabs or newlines"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIITabOrNewline",
+      "local_name": "isASCIITabOrNewline",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIITabOrNewline",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-whitespace": {
+      "spec": "infra",
+      "id": "ascii-whitespace",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII whitespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIWhitespace",
+      "local_name": "isASCIIWhitespace",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIWhitespace",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "c0-control": {
+      "spec": "infra",
+      "id": "c0-control",
+      "old_ids": [],
+      "link_texts": [
+        "C0 control"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isC0Control",
+      "local_name": "isC0Control",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isC0Control",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          0,
+          31
+        ]
+      }
+    },
+    "c0-control-or-space": {
+      "spec": "infra",
+      "id": "c0-control-or-space",
+      "old_ids": [],
+      "link_texts": [
+        "C0 control or space",
+        "C0 controls or spaces"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isC0ControlOrSpace",
+      "local_name": "isC0ControlOrSpace",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isC0ControlOrSpace",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "control": {
+      "spec": "infra",
+      "id": "control",
+      "old_ids": [],
+      "link_texts": [
+        "control"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isControl",
+      "local_name": "isControl",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isControl",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-digit": {
+      "spec": "infra",
+      "id": "ascii-digit",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII digit"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIDigit",
+      "local_name": "isASCIIDigit",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIDigit",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          48,
+          57
+        ]
+      }
+    },
+    "ascii-upper-hex-digit": {
+      "spec": "infra",
+      "id": "ascii-upper-hex-digit",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII upper hex digit"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIUpperHexDigit",
+      "local_name": "isASCIIUpperHexDigit",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIUpperHexDigit",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-lower-hex-digit": {
+      "spec": "infra",
+      "id": "ascii-lower-hex-digit",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII lower hex digit"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIILowerHexDigit",
+      "local_name": "isASCIILowerHexDigit",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIILowerHexDigit",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-hex-digit": {
+      "spec": "infra",
+      "id": "ascii-hex-digit",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII hex digit"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIHexDigit",
+      "local_name": "isASCIIHexDigit",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIHexDigit",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-upper-alpha": {
+      "spec": "infra",
+      "id": "ascii-upper-alpha",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII upper alpha"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIUpperAlpha",
+      "local_name": "isASCIIUpperAlpha",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIUpperAlpha",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          65,
+          90
+        ]
+      }
+    },
+    "ascii-lower-alpha": {
+      "spec": "infra",
+      "id": "ascii-lower-alpha",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII lower alpha"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIILowerAlpha",
+      "local_name": "isASCIILowerAlpha",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIILowerAlpha",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      },
+      "unit_meta": {
+        "range": [
+          97,
+          122
+        ]
+      }
+    },
+    "ascii-alpha": {
+      "spec": "infra",
+      "id": "ascii-alpha",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII alpha"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIAlpha",
+      "local_name": "isASCIIAlpha",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIAlpha",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "ascii-alphanumeric": {
+      "spec": "infra",
+      "id": "ascii-alphanumeric",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII alphanumeric"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIAlphanumeric",
+      "local_name": "isASCIIAlphanumeric",
+      "module": "Infra.Generated",
+      "kind": "set",
+      "type": "{C : Type} \u2192 [CharLike C] \u2192 C \u2192 Bool",
+      "params": [
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{C : Type}"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "c",
+          "type": "C",
+          "raw_binder": "(c : C)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "set",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIAlphanumeric",
+        "data-lean-params": "{C : Type} [CharLike C] (c : C)"
+      }
+    },
+    "string": {
+      "spec": "infra",
+      "id": "string",
+      "old_ids": [],
+      "link_texts": [
+        "string",
+        "JavaScript string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.JSString",
+      "local_name": "JSString",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.JSString",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.JSString"
+      }
+    },
+    "code-unit": {
+      "spec": "infra",
+      "id": "code-unit",
+      "old_ids": [],
+      "link_texts": [
+        "code units",
+        "code unit"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.CodeUnit",
+      "local_name": "CodeUnit",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.CodeUnit",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.CodeUnit"
+      }
+    },
+    "string-length": {
+      "spec": "infra",
+      "id": "string-length",
+      "old_ids": [],
+      "link_texts": [
+        "length"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string",
+        "JavaScript string",
+        "ASCII string",
+        "isomorphic string",
+        "scalar value string"
+      ],
+      "lean_name": "Infra.stringLength",
+      "local_name": "stringLength",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.stringLength",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.stringLength"
+      }
+    },
+    "string-code-point-length": {
+      "spec": "infra",
+      "id": "string-code-point-length",
+      "old_ids": [],
+      "link_texts": [
+        "code point length"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string",
+        "JavaScript string",
+        "ASCII string",
+        "isomorphic string",
+        "scalar value string"
+      ],
+      "lean_name": "Infra.stringCodePointLength",
+      "local_name": "stringCodePointLength",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.stringCodePointLength",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.stringCodePointLength"
+      }
+    },
+    "ascii-string": {
+      "spec": "infra",
+      "id": "ascii-string",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIIString",
+      "local_name": "isASCIIString",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 Bool",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIIString",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)",
+        "data-lean-refined-type": "ASCIIString",
+        "data-lean-value-type": "Infra.ASCIIString"
+      },
+      "value_type": "Infra.ASCIIString",
+      "refined_type": "ASCIIString",
+      "refined_base": "String"
+    },
+    "isomorphic-string": {
+      "spec": "infra",
+      "id": "isomorphic-string",
+      "old_ids": [],
+      "link_texts": [
+        "isomorphic string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isIsomorphicString",
+      "local_name": "isIsomorphicString",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 Bool",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isIsomorphicString",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)",
+        "data-lean-refined-type": "IsomorphicString",
+        "data-lean-value-type": "Infra.IsomorphicString"
+      },
+      "value_type": "Infra.IsomorphicString",
+      "refined_type": "IsomorphicString",
+      "refined_base": "String"
+    },
+    "scalar-value-string": {
+      "spec": "infra",
+      "id": "scalar-value-string",
+      "old_ids": [],
+      "link_texts": [
+        "scalar value string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isScalarValueString",
+      "local_name": "isScalarValueString",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "s",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isScalarValueString",
+        "data-lean-value-type": "String"
+      },
+      "value_type": "String"
+    },
+    "javascript-string-convert": {
+      "spec": "infra",
+      "id": "javascript-string-convert",
+      "old_ids": [],
+      "link_texts": [
+        "convert"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string",
+        "JavaScript string"
+      ],
+      "lean_name": "Infra.convertToScalarValueString",
+      "local_name": "convertToScalarValueString",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "JSString \u2192 String",
+      "params": [
+        {
+          "name": "s",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.convertToScalarValueString"
+      }
+    },
+    "string-is": {
+      "spec": "infra",
+      "id": "string-is",
+      "old_ids": [],
+      "link_texts": [
+        "is",
+        "identical to"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string"
+      ],
+      "lean_name": "Infra.stringIs",
+      "local_name": "stringIs",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.stringIs",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.stringIs"
+      }
+    },
+    "code-unit-prefix": {
+      "spec": "infra",
+      "id": "code-unit-prefix",
+      "old_ids": [],
+      "link_texts": [
+        "code unit prefix"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isCodeUnitPrefix",
+      "local_name": "isCodeUnitPrefix",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "JSString \u2192 JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "potentialPrefix",
+          "type": "JSString"
+        },
+        {
+          "name": "input",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isCodeUnitPrefix"
+      }
+    },
+    "string-starts-with": {
+      "spec": "infra",
+      "id": "string-starts-with",
+      "old_ids": [],
+      "link_texts": [
+        "starts with"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string"
+      ],
+      "lean_name": "Infra.stringStartsWith",
+      "local_name": "stringStartsWith",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "JSString \u2192 JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "input",
+          "type": "JSString"
+        },
+        {
+          "name": "potentialPrefix",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stringStartsWith"
+      }
+    },
+    "code-unit-suffix": {
+      "spec": "infra",
+      "id": "code-unit-suffix",
+      "old_ids": [],
+      "link_texts": [
+        "code unit suffix"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isCodeUnitSuffix",
+      "local_name": "isCodeUnitSuffix",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "JSString \u2192 JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "potentialSuffix",
+          "type": "JSString"
+        },
+        {
+          "name": "input",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isCodeUnitSuffix"
+      }
+    },
+    "string-ends-with": {
+      "spec": "infra",
+      "id": "string-ends-with",
+      "old_ids": [],
+      "link_texts": [
+        "ends with"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string"
+      ],
+      "lean_name": "Infra.stringEndsWith",
+      "local_name": "stringEndsWith",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "JSString \u2192 JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "input",
+          "type": "JSString"
+        },
+        {
+          "name": "potentialSuffix",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stringEndsWith"
+      }
+    },
+    "code-unit-less-than": {
+      "spec": "infra",
+      "id": "code-unit-less-than",
+      "old_ids": [],
+      "link_texts": [
+        "code unit less than"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isCodeUnitLessThan",
+      "local_name": "isCodeUnitLessThan",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "JSString \u2192 JSString \u2192 Bool",
+      "params": [
+        {
+          "name": "a",
+          "type": "JSString"
+        },
+        {
+          "name": "b",
+          "type": "JSString"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isCodeUnitLessThan"
+      }
+    },
+    "code-unit-substring": {
+      "spec": "infra",
+      "id": "code-unit-substring",
+      "old_ids": [],
+      "link_texts": [
+        "code unit substring"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codeUnitSubstring",
+      "local_name": "codeUnitSubstring",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "Nat \u2192 Nat \u2192 JSString \u2192 JSString",
+      "params": [
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "length",
+          "type": "Nat",
+          "raw_binder": "(length : Nat)"
+        },
+        {
+          "name": "string",
+          "type": "JSString",
+          "raw_binder": "(string : JSString)"
+        }
+      ],
+      "return_type": "JSString",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codeUnitSubstring",
+        "data-lean-params": "(start : Nat) (length : Nat) (string : JSString)",
+        "data-lean-ret": "JSString"
+      }
+    },
+    "code-unit-substring-by-positions": {
+      "spec": "infra",
+      "id": "code-unit-substring-by-positions",
+      "old_ids": [],
+      "link_texts": [
+        "code unit substring",
+        "code unit substring by positions"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codeUnitSubstringByPositions",
+      "local_name": "codeUnitSubstringByPositions",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "end_",
+          "type": "Nat",
+          "raw_binder": "(end_ : Nat)"
+        },
+        {
+          "name": "string",
+          "type": "JSString",
+          "raw_binder": "(string : JSString)"
+        }
+      ],
+      "return_type": "JSString",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codeUnitSubstringByPositions",
+        "data-lean-params": "(start : Nat) (end_ : Nat) (string : JSString)",
+        "data-lean-ret": "JSString"
+      }
+    },
+    "code-unit-substring-to-the-end-of-the-string": {
+      "spec": "infra",
+      "id": "code-unit-substring-to-the-end-of-the-string",
+      "old_ids": [],
+      "link_texts": [
+        "code unit substring",
+        "code unit substring to the end of the string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codeUnitSubstringToEnd",
+      "local_name": "codeUnitSubstringToEnd",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "string",
+          "type": "JSString",
+          "raw_binder": "(string : JSString)"
+        }
+      ],
+      "return_type": "JSString",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codeUnitSubstringToEnd",
+        "data-lean-params": "(start : Nat) (string : JSString)",
+        "data-lean-ret": "JSString"
+      }
+    },
+    "code-point-substring": {
+      "spec": "infra",
+      "id": "code-point-substring",
+      "old_ids": [],
+      "link_texts": [
+        "code point substring"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codePointSubstring",
+      "local_name": "codePointSubstring",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 Nat \u2192 Nat \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "string",
+          "type": "S",
+          "raw_binder": "(string : S)"
+        },
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "length",
+          "type": "Nat",
+          "raw_binder": "(length : Nat)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codePointSubstring",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (string : S) (start : Nat) (length : Nat)",
+        "data-lean-ret": "S"
+      }
+    },
+    "code-point-substring-by-positions": {
+      "spec": "infra",
+      "id": "code-point-substring-by-positions",
+      "old_ids": [],
+      "link_texts": [
+        "code point substring",
+        "code point substring by positions"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codePointSubstringByPositions",
+      "local_name": "codePointSubstringByPositions",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "end_",
+          "type": "Nat",
+          "raw_binder": "(end_ : Nat)"
+        },
+        {
+          "name": "string",
+          "type": "S",
+          "raw_binder": "(string : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codePointSubstringByPositions",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (start : Nat) (end_ : Nat) (string : S)",
+        "data-lean-ret": "S"
+      }
+    },
+    "code-point-substring-to-the-end-of-the-string": {
+      "spec": "infra",
+      "id": "code-point-substring-to-the-end-of-the-string",
+      "old_ids": [],
+      "link_texts": [
+        "code point substring",
+        "code point substring to the end of the string"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.codePointSubstringToEnd",
+      "local_name": "codePointSubstringToEnd",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "start",
+          "type": "Nat",
+          "raw_binder": "(start : Nat)"
+        },
+        {
+          "name": "string",
+          "type": "S",
+          "raw_binder": "(string : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.codePointSubstringToEnd",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (start : Nat) (string : S)",
+        "data-lean-ret": "S"
+      }
+    },
+    "isomorphic-encode": {
+      "spec": "infra",
+      "id": "isomorphic-encode",
+      "old_ids": [],
+      "link_texts": [
+        "isomorphic encode"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isomorphicEncode",
+      "local_name": "isomorphicEncode",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "IsomorphicString \u2192 ByteSequence",
+      "params": [
+        {
+          "name": "input",
+          "type": "IsomorphicString"
+        }
+      ],
+      "return_type": "ByteSequence",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isomorphicEncode"
+      }
+    },
+    "ascii-lowercase": {
+      "spec": "infra",
+      "id": "ascii-lowercase",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII lowercase"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.asciiLowercase",
+      "local_name": "asciiLowercase",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": "Infra.asciiLowerChar",
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-elem-fn": "asciiLowerChar",
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.asciiLowercase",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "ascii-uppercase": {
+      "spec": "infra",
+      "id": "ascii-uppercase",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII uppercase"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.asciiUppercase",
+      "local_name": "asciiUppercase",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": "Infra.asciiUpperChar",
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-elem-fn": "asciiUpperChar",
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.asciiUppercase",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "ascii-case-insensitive": {
+      "spec": "infra",
+      "id": "ascii-case-insensitive",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII case-insensitive"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.isASCIICaseInsensitive",
+      "local_name": "isASCIICaseInsensitive",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S \u2192 Bool",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "A",
+          "type": "S",
+          "raw_binder": "(A : S)"
+        },
+        {
+          "name": "B",
+          "type": "S",
+          "raw_binder": "(B : S)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isASCIICaseInsensitive",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (A : S) (B : S)"
+      }
+    },
+    "ascii-encode": {
+      "spec": "infra",
+      "id": "ascii-encode",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII encode"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.asciiEncode",
+      "local_name": "asciiEncode",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "ASCIIString \u2192 ByteSequence",
+      "params": [
+        {
+          "name": "input",
+          "type": "ASCIIString"
+        }
+      ],
+      "return_type": "ByteSequence",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.asciiEncode"
+      }
+    },
+    "ascii-decode": {
+      "spec": "infra",
+      "id": "ascii-decode",
+      "old_ids": [],
+      "link_texts": [
+        "ASCII decode"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.asciiDecode",
+      "local_name": "asciiDecode",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "(input : ByteSequence) \u2192 (input.all isASCIIByte = true) \u2192 ASCIIString",
+      "params": [
+        {
+          "name": "input",
+          "type": "ByteSequence"
+        },
+        {
+          "name": "h_assert_1",
+          "type": "input.all isASCIIByte = true"
+        }
+      ],
+      "return_type": "ASCIIString",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.asciiDecode",
+        "data-lean-ret": "ASCIIString"
+      }
+    },
+    "strip-newlines": {
+      "spec": "infra",
+      "id": "strip-newlines",
+      "old_ids": [],
+      "link_texts": [
+        "strip newlines"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.stripNewlines",
+      "local_name": "stripNewlines",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stripNewlines",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "normalize-newlines": {
+      "spec": "infra",
+      "id": "normalize-newlines",
+      "old_ids": [],
+      "link_texts": [
+        "normalize newlines"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.normalizeNewlines",
+      "local_name": "normalizeNewlines",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.normalizeNewlines",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "strip-leading-and-trailing-ascii-whitespace": {
+      "spec": "infra",
+      "id": "strip-leading-and-trailing-ascii-whitespace",
+      "old_ids": [],
+      "link_texts": [
+        "strip leading and trailing ASCII whitespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.stripLeadingAndTrailingASCIIWhitespace",
+      "local_name": "stripLeadingAndTrailingASCIIWhitespace",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stripLeadingAndTrailingASCIIWhitespace",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "strip-and-collapse-ascii-whitespace": {
+      "spec": "infra",
+      "id": "strip-and-collapse-ascii-whitespace",
+      "old_ids": [],
+      "link_texts": [
+        "strip and collapse ASCII whitespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.stripAndCollapseASCIIWhitespace",
+      "local_name": "stripAndCollapseASCIIWhitespace",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "s",
+          "type": "S",
+          "raw_binder": "(s : S)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stripAndCollapseASCIIWhitespace",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (s : S)"
+      }
+    },
+    "collect-a-sequence-of-code-points": {
+      "spec": "infra",
+      "id": "collect-a-sequence-of-code-points",
+      "old_ids": [],
+      "link_texts": [
+        "collect a sequence of code points",
+        "collecting a sequence of code points"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.collectCodePoints",
+      "local_name": "collectCodePoints",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "condition",
+          "type": "C \u2192 Bool",
+          "raw_binder": "(condition : C \u2192 Bool)"
+        },
+        {
+          "name": "input",
+          "type": "S",
+          "raw_binder": "(input : S)"
+        },
+        {
+          "name": "position",
+          "type": "Nat",
+          "raw_binder": "(position : Nat)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "mut-pos",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.collectCodePoints",
+        "data-lean-params": "{S C : Type} [StringLike S C] (condition : C \u2192 Bool) (input : S) (position : Nat)",
+        "data-lean-ret": "S"
+      },
+      "unit_meta": {
+        "collect_while": true,
+        "seq_is_string": false,
+        "seq_is_string_like": true
+      }
+    },
+    "string-position-variable": {
+      "spec": "infra",
+      "id": "string-position-variable",
+      "old_ids": [],
+      "link_texts": [
+        "position variable"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string"
+      ],
+      "lean_name": "Infra.PositionVar",
+      "local_name": "PositionVar",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.PositionVar",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.PositionVar"
+      }
+    },
+    "skip-ascii-whitespace": {
+      "spec": "infra",
+      "id": "skip-ascii-whitespace",
+      "old_ids": [],
+      "link_texts": [
+        "skip ASCII whitespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.skipASCIIWhitespace",
+      "local_name": "skipASCIIWhitespace",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "input",
+          "type": "S",
+          "raw_binder": "(input : S)"
+        },
+        {
+          "name": "position",
+          "type": "Nat",
+          "raw_binder": "(position : Nat)"
+        }
+      ],
+      "return_type": "Unit",
+      "effect": "mut-pos",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.skipASCIIWhitespace",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (input : S) (position : Nat)"
+      },
+      "unit_meta": {
+        "collect_while_skip": "isASCIIWhitespace",
+        "seq_is_string": false,
+        "seq_is_string_like": true
+      }
+    },
+    "strictly-split": {
+      "spec": "infra",
+      "id": "strictly-split",
+      "old_ids": [],
+      "link_texts": [
+        "strictly split a string",
+        "strictly split"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.strictlySplit",
+      "local_name": "strictlySplit",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 C \u2192 List S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "input",
+          "type": "S",
+          "raw_binder": "(input : S)"
+        },
+        {
+          "name": "delimiter",
+          "type": "C",
+          "raw_binder": "(delimiter : C)"
+        }
+      ],
+      "return_type": "List S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.strictlySplit",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (input : S) (delimiter : C)",
+        "data-lean-ret": "List S"
+      }
+    },
+    "split-on-ascii-whitespace": {
+      "spec": "infra",
+      "id": "split-on-ascii-whitespace",
+      "old_ids": [],
+      "link_texts": [
+        "split a string input on ASCII whitespace",
+        "split on ASCII whitespace",
+        "split a string on ASCII whitespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.splitOnASCIIWhitespace",
+      "local_name": "splitOnASCIIWhitespace",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 List S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "input",
+          "type": "S",
+          "raw_binder": "(input : S)"
+        }
+      ],
+      "return_type": "List S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.splitOnASCIIWhitespace",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (input : S)",
+        "data-lean-ret": "List S"
+      }
+    },
+    "split-on-commas": {
+      "spec": "infra",
+      "id": "split-on-commas",
+      "old_ids": [],
+      "link_texts": [
+        "split a string input on commas",
+        "split on commas",
+        "split a string on commas"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.splitOnCommas",
+      "local_name": "splitOnCommas",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 [CharLike C] \u2192 S \u2192 List S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "",
+          "type": "CharLike C",
+          "instance": true,
+          "raw_binder": "[CharLike C]"
+        },
+        {
+          "name": "input",
+          "type": "S",
+          "raw_binder": "(input : S)"
+        }
+      ],
+      "return_type": "List S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.splitOnCommas",
+        "data-lean-params": "{S C : Type} [StringLike S C] [CharLike C] (input : S)",
+        "data-lean-ret": "List S"
+      }
+    },
+    "string-concatenate": {
+      "spec": "infra",
+      "id": "string-concatenate",
+      "old_ids": [],
+      "link_texts": [
+        "concatenate",
+        "concatenation"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "string"
+      ],
+      "lean_name": "Infra.stringConcatenate",
+      "local_name": "stringConcatenate",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{S : Type} \u2192 {C : Type} \u2192 [StringLike S C] \u2192 List S \u2192 Option S \u2192 S",
+      "params": [
+        {
+          "name": "S",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "C",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "StringLike S C",
+          "instance": true,
+          "raw_binder": "[StringLike S C]"
+        },
+        {
+          "name": "list",
+          "type": "List S",
+          "raw_binder": "(list : List S)"
+        },
+        {
+          "name": "separator",
+          "type": "Option S",
+          "default": "none",
+          "optional": true,
+          "raw_binder": "(separator : Option S := none)"
+        }
+      ],
+      "return_type": "S",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stringConcatenate",
+        "data-lean-params": "{S C : Type} [StringLike S C] (list : List S) (separator : Option S := none)",
+        "data-lean-ret": "S"
+      }
+    },
+    "allowed": {
+      "spec": "infra",
+      "id": "allowed",
+      "old_ids": [],
+      "link_texts": [
+        "allowed"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Singleton.allowed",
+      "local_name": "Singleton.allowed",
+      "module": "Infra.Generated",
+      "kind": "enum",
+      "type": "Singleton",
+      "params": [],
+      "return_type": "Singleton",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": "Singleton",
+      "ctor": "allowed",
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-ctor": "allowed",
+        "data-lean-kind": "enum",
+        "data-lean-member-of": "Singleton",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.Singleton.allowed"
+      }
+    },
+    "blocked": {
+      "spec": "infra",
+      "id": "blocked",
+      "old_ids": [],
+      "link_texts": [
+        "blocked"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Singleton.blocked",
+      "local_name": "Singleton.blocked",
+      "module": "Infra.Generated",
+      "kind": "enum",
+      "type": "Singleton",
+      "params": [],
+      "return_type": "Singleton",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": "Singleton",
+      "ctor": "blocked",
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-ctor": "blocked",
+        "data-lean-kind": "enum",
+        "data-lean-member-of": "Singleton",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.Singleton.blocked"
+      }
+    },
+    "failure": {
+      "spec": "infra",
+      "id": "failure",
+      "old_ids": [],
+      "link_texts": [
+        "failure"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Singleton.failure",
+      "local_name": "Singleton.failure",
+      "module": "Infra.Generated",
+      "kind": "enum",
+      "type": "Singleton",
+      "params": [],
+      "return_type": "Singleton",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": "Singleton",
+      "ctor": "failure",
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-ctor": "failure",
+        "data-lean-kind": "enum",
+        "data-lean-member-of": "Singleton",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.Singleton.failure"
+      }
+    },
+    "success": {
+      "spec": "infra",
+      "id": "success",
+      "old_ids": [],
+      "link_texts": [
+        "success"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Singleton.success",
+      "local_name": "Singleton.success",
+      "module": "Infra.Generated",
+      "kind": "enum",
+      "type": "Singleton",
+      "params": [],
+      "return_type": "Singleton",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": "Singleton",
+      "ctor": "success",
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-ctor": "success",
+        "data-lean-kind": "enum",
+        "data-lean-member-of": "Singleton",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.Singleton.success"
+      }
+    },
+    "lean-enum-singleton": {
+      "spec": "infra",
+      "id": "lean-enum-singleton",
+      "old_ids": [],
+      "link_texts": [
+        "Singleton"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Singleton",
+      "local_name": "Singleton",
+      "module": "Infra.Generated",
+      "kind": "enum",
+      "type": "Type",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": [
+        {
+          "spec_id": "allowed",
+          "text": "allowed",
+          "ctor": "allowed"
+        },
+        {
+          "spec_id": "blocked",
+          "text": "blocked",
+          "ctor": "blocked"
+        },
+        {
+          "spec_id": "failure",
+          "text": "failure",
+          "ctor": "failure"
+        },
+        {
+          "spec_id": "success",
+          "text": "success",
+          "ctor": "success"
+        }
+      ],
+      "context_params": [],
+      "data_lean_attrs": {}
+    },
+    "list": {
+      "spec": "infra",
+      "id": "list",
+      "old_ids": [],
+      "link_texts": [
+        "list"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "List",
+      "local_name": "List",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "List",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "List"
+      }
+    },
+    "list-append": {
+      "spec": "infra",
+      "id": "list-append",
+      "old_ids": [],
+      "link_texts": [
+        "append"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list"
+      ],
+      "lean_name": "Infra.listAppend",
+      "local_name": "listAppend",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "xs",
+          "type": "List \u03b1",
+          "raw_binder": "(xs : List \u03b1)"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listAppend",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listAppend",
+        "data-lean-params": "{\u03b1 : Type} (xs : List \u03b1) (item : \u03b1)",
+        "data-lean-ret": "List \u03b1"
+      }
+    },
+    "list-extend": {
+      "spec": "infra",
+      "id": "list-extend",
+      "old_ids": [],
+      "link_texts": [
+        "extend"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list"
+      ],
+      "lean_name": "Infra.listExtend",
+      "local_name": "listExtend",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "A",
+          "type": "List \u03b1",
+          "raw_binder": "(A : List \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "List \u03b1",
+          "raw_binder": "(B : List \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "mut-self",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listExtend",
+        "data-lean-params": "{\u03b1 : Type} (A : List \u03b1) (B : List \u03b1)"
+      }
+    },
+    "list-prepend": {
+      "spec": "infra",
+      "id": "list-prepend",
+      "old_ids": [],
+      "link_texts": [
+        "prepend"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list"
+      ],
+      "lean_name": "Infra.listPrepend",
+      "local_name": "listPrepend",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listPrepend",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listPrepend"
+      }
+    },
+    "list-replace": {
+      "spec": "infra",
+      "id": "list-replace",
+      "old_ids": [],
+      "link_texts": [
+        "replace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list"
+      ],
+      "lean_name": "Infra.listReplace",
+      "local_name": "listReplace",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listReplace",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listReplace"
+      }
+    },
+    "list-insert": {
+      "spec": "infra",
+      "id": "list-insert",
+      "old_ids": [],
+      "link_texts": [
+        "insert"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "set"
+      ],
+      "lean_name": "Infra.listInsert",
+      "local_name": "listInsert",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listInsert",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listInsert"
+      }
+    },
+    "list-remove": {
+      "spec": "infra",
+      "id": "list-remove",
+      "old_ids": [],
+      "link_texts": [
+        "remove"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "set"
+      ],
+      "lean_name": "Infra.listRemove",
+      "local_name": "listRemove",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 List \u03b1 \u2192 (\u03b1 \u2192 Bool) \u2192 Bool",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        },
+        {
+          "name": "condition",
+          "type": "\u03b1 \u2192 Bool",
+          "raw_binder": "(condition : \u03b1 \u2192 Bool)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listRemove",
+        "data-lean-params": "{\u03b1 : Type} (list : List \u03b1) (condition : \u03b1 \u2192 Bool)"
+      }
+    },
+    "list-empty": {
+      "spec": "infra",
+      "id": "list-empty",
+      "old_ids": [],
+      "link_texts": [
+        "empty"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listEmpty",
+      "local_name": "listEmpty",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listEmpty",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listEmpty"
+      }
+    },
+    "list-contain": {
+      "spec": "infra",
+      "id": "list-contain",
+      "old_ids": [],
+      "link_texts": [
+        "contains",
+        "contain",
+        "exist"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listContains",
+      "local_name": "listContains",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listContains",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listContains"
+      }
+    },
+    "list-size": {
+      "spec": "infra",
+      "id": "list-size",
+      "old_ids": [],
+      "link_texts": [
+        "size"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listSize",
+      "local_name": "listSize",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listSize",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listSize"
+      }
+    },
+    "list-is-empty": {
+      "spec": "infra",
+      "id": "list-is-empty",
+      "old_ids": [],
+      "link_texts": [
+        "is empty",
+        "is not empty"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listIsEmpty",
+      "local_name": "listIsEmpty",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listIsEmpty",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listIsEmpty"
+      }
+    },
+    "list-get-the-indices": {
+      "spec": "infra",
+      "id": "list-get-the-indices",
+      "old_ids": [],
+      "link_texts": [
+        "get the indices",
+        "indices"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listIndices",
+      "local_name": "listIndices",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 List \u03b1 \u2192 OrderedSet Nat",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet Nat",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listIndices",
+        "data-lean-params": "{\u03b1 : Type} (list : List \u03b1)",
+        "data-lean-ret": "OrderedSet Nat"
+      }
+    },
+    "list-slice": {
+      "spec": "infra",
+      "id": "list-slice",
+      "old_ids": [],
+      "link_texts": [
+        "slice"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listSlice",
+      "local_name": "listSlice",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [Inhabited \u03b1] \u2192 List \u03b1 \u2192 Nat \u2192 Nat \u2192 List \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "Inhabited \u03b1",
+          "instance": true,
+          "raw_binder": "[Inhabited \u03b1]"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        },
+        {
+          "name": "from_",
+          "type": "Nat",
+          "default": "0",
+          "optional": true,
+          "raw_binder": "(from_ : Nat := 0)"
+        },
+        {
+          "name": "to",
+          "type": "Nat",
+          "default": "list.length",
+          "optional": true,
+          "raw_binder": "(to : Nat := list.length)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listSlice",
+        "data-lean-params": "{\u03b1 : Type} [Inhabited \u03b1] (list : List \u03b1) (from_ : Nat := 0) (to : Nat := list.length)",
+        "data-lean-ret": "List \u03b1"
+      }
+    },
+    "list-has-duplicates": {
+      "spec": "infra",
+      "id": "list-has-duplicates",
+      "old_ids": [],
+      "link_texts": [
+        "has duplicates"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list"
+      ],
+      "lean_name": "Infra.listHasDuplicates",
+      "local_name": "listHasDuplicates",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 List \u03b1 \u2192 Bool",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listHasDuplicates",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (list : List \u03b1)"
+      }
+    },
+    "list-clone": {
+      "spec": "infra",
+      "id": "list-clone",
+      "old_ids": [],
+      "link_texts": [
+        "clone"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listClone",
+      "local_name": "listClone",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [Inhabited \u03b1] \u2192 List \u03b1 \u2192 List \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "Inhabited \u03b1",
+          "instance": true,
+          "raw_binder": "[Inhabited \u03b1]"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listClone",
+        "data-lean-params": "{\u03b1 : Type} [Inhabited \u03b1] (list : List \u03b1)"
+      }
+    },
+    "list-reverse": {
+      "spec": "infra",
+      "id": "list-reverse",
+      "old_ids": [],
+      "link_texts": [
+        "reverse"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listReverse",
+      "local_name": "listReverse",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "list",
+          "type": "List \u03b1",
+          "raw_binder": "(list : List \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.listReverse",
+        "data-lean-params": "{\u03b1 : Type} (list : List \u03b1)"
+      }
+    },
+    "list-sort-in-ascending-order": {
+      "spec": "infra",
+      "id": "list-sort-in-ascending-order",
+      "old_ids": [],
+      "link_texts": [
+        "sort in ascending order",
+        "sorting in ascending order",
+        "sort",
+        "sorting"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listSortAscending",
+      "local_name": "listSortAscending",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listSortAscending",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listSortAscending"
+      }
+    },
+    "list-sort-in-descending-order": {
+      "spec": "infra",
+      "id": "list-sort-in-descending-order",
+      "old_ids": [],
+      "link_texts": [
+        "sort in descending order",
+        "sorting in descending order"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "list",
+        "stack",
+        "queue",
+        "set"
+      ],
+      "lean_name": "Infra.listSortDescending",
+      "local_name": "listSortDescending",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.listSortDescending",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.listSortDescending"
+      }
+    },
+    "stack": {
+      "spec": "infra",
+      "id": "stack",
+      "old_ids": [],
+      "link_texts": [
+        "stacks",
+        "stack"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Stack",
+      "local_name": "Stack",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.Stack",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.Stack"
+      }
+    },
+    "stack-push": {
+      "spec": "infra",
+      "id": "stack-push",
+      "old_ids": [],
+      "link_texts": [
+        "push"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "stack"
+      ],
+      "lean_name": "Infra.stackPush",
+      "local_name": "stackPush",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "xs",
+          "type": "Stack \u03b1",
+          "raw_binder": "(xs : Stack \u03b1)"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.stackPush",
+        "data-lean-params": "{\u03b1 : Type} (xs : Stack \u03b1) (item : \u03b1)"
+      }
+    },
+    "stack-pop": {
+      "spec": "infra",
+      "id": "stack-pop",
+      "old_ids": [],
+      "link_texts": [
+        "pop"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "stack"
+      ],
+      "lean_name": "Infra.stackPop",
+      "local_name": "stackPop",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.stackPop",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.stackPop"
+      }
+    },
+    "stack-peek": {
+      "spec": "infra",
+      "id": "stack-peek",
+      "old_ids": [],
+      "link_texts": [
+        "peek"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "stack"
+      ],
+      "lean_name": "Infra.stackPeek",
+      "local_name": "stackPeek",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.stackPeek",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.stackPeek"
+      }
+    },
+    "queue": {
+      "spec": "infra",
+      "id": "queue",
+      "old_ids": [],
+      "link_texts": [
+        "queues",
+        "queue"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.Queue",
+      "local_name": "Queue",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.Queue",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.Queue"
+      }
+    },
+    "queue-enqueue": {
+      "spec": "infra",
+      "id": "queue-enqueue",
+      "old_ids": [],
+      "link_texts": [
+        "enqueue"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "queue"
+      ],
+      "lean_name": "Infra.queueEnqueue",
+      "local_name": "queueEnqueue",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "xs",
+          "type": "Queue \u03b1",
+          "raw_binder": "(xs : Queue \u03b1)"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        }
+      ],
+      "return_type": "List \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.queueEnqueue",
+        "data-lean-params": "{\u03b1 : Type} (xs : Queue \u03b1) (item : \u03b1)"
+      }
+    },
+    "queue-dequeue": {
+      "spec": "infra",
+      "id": "queue-dequeue",
+      "old_ids": [],
+      "link_texts": [
+        "dequeue"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "queue"
+      ],
+      "lean_name": "Infra.queueDequeue",
+      "local_name": "queueDequeue",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.queueDequeue",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.queueDequeue"
+      }
+    },
+    "ordered-set": {
+      "spec": "infra",
+      "id": "ordered-set",
+      "old_ids": [],
+      "link_texts": [
+        "ordered sets",
+        "ordered set",
+        "set"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.OrderedSet",
+      "local_name": "OrderedSet",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.OrderedSet",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.OrderedSet"
+      }
+    },
+    "set-create": {
+      "spec": "infra",
+      "id": "set-create",
+      "old_ids": [],
+      "link_texts": [
+        "create"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setCreate",
+      "local_name": "setCreate",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 List \u03b1 \u2192 OrderedSet \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "input",
+          "type": "List \u03b1",
+          "raw_binder": "(input : List \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setCreate",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (input : List \u03b1)",
+        "data-lean-ret": "OrderedSet \u03b1"
+      }
+    },
+    "set-append": {
+      "spec": "infra",
+      "id": "set-append",
+      "old_ids": [],
+      "link_texts": [
+        "append"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setAppend",
+      "local_name": "setAppend",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 OrderedSet \u03b1 \u2192 \u03b1 \u2192 OrderedSet \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "set_",
+          "type": "OrderedSet \u03b1"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setAppend",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (set : OrderedSet \u03b1) (item : \u03b1)"
+      }
+    },
+    "set-extend": {
+      "spec": "infra",
+      "id": "set-extend",
+      "old_ids": [],
+      "link_texts": [
+        "extend"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setExtend",
+      "local_name": "setExtend",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "A",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(A : OrderedSet \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "List \u03b1",
+          "raw_binder": "(B : List \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "mut-self",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setExtend",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (A : OrderedSet \u03b1) (B : List \u03b1)"
+      }
+    },
+    "set-prepend": {
+      "spec": "infra",
+      "id": "set-prepend",
+      "old_ids": [],
+      "link_texts": [
+        "prepend"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setPrepend",
+      "local_name": "setPrepend",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 OrderedSet \u03b1 \u2192 \u03b1 \u2192 OrderedSet \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "set_",
+          "type": "OrderedSet \u03b1"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setPrepend",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (set : OrderedSet \u03b1) (item : \u03b1)"
+      }
+    },
+    "set-replace": {
+      "spec": "infra",
+      "id": "set-replace",
+      "old_ids": [],
+      "link_texts": [
+        "replace",
+        "replacing"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setReplace",
+      "local_name": "setReplace",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 OrderedSet \u03b1 \u2192 \u03b1 \u2192 \u03b1 \u2192 OrderedSet \u03b1",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "set_",
+          "type": "OrderedSet \u03b1"
+        },
+        {
+          "name": "item",
+          "type": "\u03b1",
+          "raw_binder": "(item : \u03b1)"
+        },
+        {
+          "name": "replacement",
+          "type": "\u03b1",
+          "raw_binder": "(replacement : \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setReplace",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (set : OrderedSet \u03b1) (item : \u03b1) (replacement : \u03b1)",
+        "data-lean-ret": "OrderedSet \u03b1"
+      }
+    },
+    "set-subset": {
+      "spec": "infra",
+      "id": "set-subset",
+      "old_ids": [],
+      "link_texts": [
+        "subset"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.isSetSubset",
+      "local_name": "isSetSubset",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "set_",
+          "type": "OrderedSet \u03b1"
+        },
+        {
+          "name": "superset",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(superset : OrderedSet \u03b1)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isSetSubset",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (set : OrderedSet \u03b1) (superset : OrderedSet \u03b1)"
+      }
+    },
+    "set-superset": {
+      "spec": "infra",
+      "id": "set-superset",
+      "old_ids": [],
+      "link_texts": [
+        "superset"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.isSetSuperset",
+      "local_name": "isSetSuperset",
+      "module": "Infra.Generated",
+      "kind": "alias",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "superset",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(superset : OrderedSet \u03b1)"
+        },
+        {
+          "name": "set_",
+          "type": "OrderedSet \u03b1"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "alias",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isSetSuperset"
+      }
+    },
+    "set-unordered-equal": {
+      "spec": "infra",
+      "id": "set-unordered-equal",
+      "old_ids": [],
+      "link_texts": [
+        "unordered equal",
+        "equal"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.isSetUnorderedEqual",
+      "local_name": "isSetUnorderedEqual",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "{\u03b1 : Type} \u2192 [BEq \u03b1] \u2192 OrderedSet \u03b1 \u2192 OrderedSet \u03b1 \u2192 Bool",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "A",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(A : OrderedSet \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(B : OrderedSet \u03b1)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.isSetUnorderedEqual",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (A : OrderedSet \u03b1) (B : OrderedSet \u03b1)"
+      }
+    },
+    "set-intersection": {
+      "spec": "infra",
+      "id": "set-intersection",
+      "old_ids": [],
+      "link_texts": [
+        "intersection"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setIntersection",
+      "local_name": "setIntersection",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "A",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(A : OrderedSet \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(B : OrderedSet \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setIntersection",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (A : OrderedSet \u03b1) (B : OrderedSet \u03b1)"
+      }
+    },
+    "set-union": {
+      "spec": "infra",
+      "id": "set-union",
+      "old_ids": [],
+      "link_texts": [
+        "union"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setUnion",
+      "local_name": "setUnion",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "",
+          "type": "Inhabited \u03b1",
+          "instance": true,
+          "raw_binder": "[Inhabited \u03b1]"
+        },
+        {
+          "name": "A",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(A : OrderedSet \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(B : OrderedSet \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setUnion",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] [Inhabited \u03b1] (A : OrderedSet \u03b1) (B : OrderedSet \u03b1)"
+      }
+    },
+    "set-difference": {
+      "spec": "infra",
+      "id": "set-difference",
+      "old_ids": [],
+      "link_texts": [
+        "difference"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "set"
+      ],
+      "lean_name": "Infra.setDifference",
+      "local_name": "setDifference",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03b1",
+          "type": "Type",
+          "implicit": true,
+          "raw_binder": "{\u03b1 : Type}"
+        },
+        {
+          "name": "",
+          "type": "BEq \u03b1",
+          "instance": true,
+          "raw_binder": "[BEq \u03b1]"
+        },
+        {
+          "name": "A",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(A : OrderedSet \u03b1)"
+        },
+        {
+          "name": "B",
+          "type": "OrderedSet \u03b1",
+          "raw_binder": "(B : OrderedSet \u03b1)"
+        }
+      ],
+      "return_type": "OrderedSet \u03b1",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.setDifference",
+        "data-lean-params": "{\u03b1 : Type} [BEq \u03b1] (A : OrderedSet \u03b1) (B : OrderedSet \u03b1)"
+      }
+    },
+    "the-range": {
+      "spec": "infra",
+      "id": "the-range",
+      "old_ids": [],
+      "link_texts": [
+        "The range",
+        "the inclusive range"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.rangeInclusive",
+      "local_name": "rangeInclusive",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.rangeInclusive",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.rangeInclusive"
+      }
+    },
+    "the-exclusive-range": {
+      "spec": "infra",
+      "id": "the-exclusive-range",
+      "old_ids": [],
+      "link_texts": [
+        "The range",
+        "the exclusive range"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.rangeExclusive",
+      "local_name": "rangeExclusive",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.rangeExclusive",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.rangeExclusive"
+      }
+    },
+    "ordered-map": {
+      "spec": "infra",
+      "id": "ordered-map",
+      "old_ids": [],
+      "link_texts": [
+        "ordered map",
+        "map"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.OrderedMap",
+      "local_name": "OrderedMap",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.OrderedMap",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Infra.OrderedMap"
+      }
+    },
+    "map-get": {
+      "spec": "infra",
+      "id": "map-get",
+      "old_ids": [],
+      "link_texts": [
+        "get the value of an entry",
+        "get",
+        "get the value"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapGet",
+      "local_name": "mapGet",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "{\u03ba : Type} \u2192 {\u03bd : Type} \u2192 [BEq \u03ba] \u2192 OrderedMap \u03ba \u03bd \u2192 \u03ba \u2192 Option \u03bd \u2192 Option \u03bd",
+      "params": [
+        {
+          "name": "\u03ba",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "\u03bd",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "BEq \u03ba",
+          "instance": true,
+          "raw_binder": "[BEq \u03ba]"
+        },
+        {
+          "name": "map",
+          "type": "OrderedMap \u03ba \u03bd",
+          "raw_binder": "(map : OrderedMap \u03ba \u03bd)"
+        },
+        {
+          "name": "key",
+          "type": "\u03ba",
+          "raw_binder": "(key : \u03ba)"
+        },
+        {
+          "name": "default",
+          "type": "Option \u03bd",
+          "default": "none",
+          "optional": true,
+          "raw_binder": "(default : Option \u03bd := none)"
+        }
+      ],
+      "return_type": "Option \u03bd",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.mapGet",
+        "data-lean-params": "{\u03ba \u03bd : Type} [BEq \u03ba] (map : OrderedMap \u03ba \u03bd) (key : \u03ba) (default : Option \u03bd := none)",
+        "data-lean-ret": "Option \u03bd"
+      }
+    },
+    "map-set": {
+      "spec": "infra",
+      "id": "map-set",
+      "old_ids": [],
+      "link_texts": [
+        "set the value of an entry",
+        "set",
+        "set the value"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapSet",
+      "local_name": "mapSet",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapSet",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapSet"
+      }
+    },
+    "map-remove": {
+      "spec": "infra",
+      "id": "map-remove",
+      "old_ids": [],
+      "link_texts": [
+        "remove an entry",
+        "remove"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapRemoveWhere",
+      "local_name": "mapRemoveWhere",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapRemoveWhere",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapRemoveWhere"
+      }
+    },
+    "map-clear": {
+      "spec": "infra",
+      "id": "map-clear",
+      "old_ids": [],
+      "link_texts": [
+        "clear"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapClear",
+      "local_name": "mapClear",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapClear",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapClear"
+      }
+    },
+    "map-exists": {
+      "spec": "infra",
+      "id": "map-exists",
+      "old_ids": [],
+      "link_texts": [
+        "contains an entry with a given key",
+        "exist",
+        "contain"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapExists",
+      "local_name": "mapExists",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapExists",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapExists"
+      }
+    },
+    "map-getting-the-keys": {
+      "spec": "infra",
+      "id": "map-getting-the-keys",
+      "old_ids": [],
+      "link_texts": [
+        "get the keys",
+        "getting the keys",
+        "keys"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapKeys",
+      "local_name": "mapKeys",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapKeys",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapKeys"
+      }
+    },
+    "map-getting-the-values": {
+      "spec": "infra",
+      "id": "map-getting-the-values",
+      "old_ids": [],
+      "link_texts": [
+        "get the values",
+        "getting the values",
+        "values"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapValues",
+      "local_name": "mapValues",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapValues",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapValues"
+      }
+    },
+    "map-size": {
+      "spec": "infra",
+      "id": "map-size",
+      "old_ids": [],
+      "link_texts": [
+        "size"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapSize",
+      "local_name": "mapSize",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03ba",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "\u03bd",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "map",
+          "type": "OrderedMap \u03ba \u03bd",
+          "raw_binder": "(map : OrderedMap \u03ba \u03bd)"
+        }
+      ],
+      "return_type": "Nat",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.mapSize",
+        "data-lean-params": "{\u03ba \u03bd : Type} (map : OrderedMap \u03ba \u03bd)",
+        "data-lean-ret": "Nat"
+      }
+    },
+    "map-is-empty": {
+      "spec": "infra",
+      "id": "map-is-empty",
+      "old_ids": [],
+      "link_texts": [
+        "is empty",
+        "is not empty"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapIsEmpty",
+      "local_name": "mapIsEmpty",
+      "module": "Infra.Generated",
+      "kind": "predicate",
+      "type": "{\u03ba : Type} \u2192 {\u03bd : Type} \u2192 OrderedMap \u03ba \u03bd \u2192 Bool",
+      "params": [
+        {
+          "name": "\u03ba",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "\u03bd",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "map",
+          "type": "OrderedMap \u03ba \u03bd",
+          "raw_binder": "(map : OrderedMap \u03ba \u03bd)"
+        }
+      ],
+      "return_type": "Bool",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "predicate",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.mapIsEmpty",
+        "data-lean-params": "{\u03ba \u03bd : Type} (map : OrderedMap \u03ba \u03bd)"
+      }
+    },
+    "map-clone": {
+      "spec": "infra",
+      "id": "map-clone",
+      "old_ids": [],
+      "link_texts": [
+        "clone"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapClone",
+      "local_name": "mapClone",
+      "module": "Infra.Generated",
+      "kind": "algorithm",
+      "type": "",
+      "params": [
+        {
+          "name": "\u03ba",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "\u03bd",
+          "type": "Type",
+          "implicit": true
+        },
+        {
+          "name": "",
+          "type": "BEq \u03ba",
+          "instance": true,
+          "raw_binder": "[BEq \u03ba]"
+        },
+        {
+          "name": "map",
+          "type": "OrderedMap \u03ba \u03bd",
+          "raw_binder": "(map : OrderedMap \u03ba \u03bd)"
+        }
+      ],
+      "return_type": "OrderedMap \u03ba \u03bd",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.mapClone",
+        "data-lean-params": "{\u03ba \u03bd : Type} [BEq \u03ba] (map : OrderedMap \u03ba \u03bd)"
+      }
+    },
+    "map-sort-in-ascending-order": {
+      "spec": "infra",
+      "id": "map-sort-in-ascending-order",
+      "old_ids": [],
+      "link_texts": [
+        "sort in ascending order",
+        "sorting in ascending order",
+        "sort",
+        "sorting"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapSortAscending",
+      "local_name": "mapSortAscending",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapSortAscending",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapSortAscending"
+      }
+    },
+    "map-sort-in-descending-order": {
+      "spec": "infra",
+      "id": "map-sort-in-descending-order",
+      "old_ids": [],
+      "link_texts": [
+        "sort in descending order",
+        "sorting in descending order"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [
+        "map"
+      ],
+      "lean_name": "Infra.mapSortDescending",
+      "local_name": "mapSortDescending",
+      "module": null,
+      "kind": "algorithm",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Infra.mapSortDescending",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "algorithm",
+        "data-lean-name": "Infra.mapSortDescending"
+      }
+    },
+    "struct": {
+      "spec": "infra",
+      "id": "struct",
+      "old_ids": [],
+      "link_texts": [
+        "struct"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Type",
+      "local_name": "Type",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Type",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Type"
+      }
+    },
+    "tuple": {
+      "spec": "infra",
+      "id": "tuple",
+      "old_ids": [],
+      "link_texts": [
+        "tuple"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Prod",
+      "local_name": "Prod",
+      "module": null,
+      "kind": "type",
+      "type": "",
+      "params": [],
+      "return_type": "",
+      "effect": "pure",
+      "error_type": null,
+      "manual": "Prod",
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "type",
+        "data-lean-name": "Prod"
+      }
+    },
+    "html-namespace": {
+      "spec": "infra",
+      "id": "html-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "HTML namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.htmlNamespace",
+      "local_name": "htmlNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.htmlNamespace"
+      }
+    },
+    "mathml-namespace": {
+      "spec": "infra",
+      "id": "mathml-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "MathML namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.mathmlNamespace",
+      "local_name": "mathmlNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.mathmlNamespace"
+      }
+    },
+    "svg-namespace": {
+      "spec": "infra",
+      "id": "svg-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "SVG namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.svgNamespace",
+      "local_name": "svgNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.svgNamespace"
+      }
+    },
+    "xlink-namespace": {
+      "spec": "infra",
+      "id": "xlink-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "XLink namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.xlinkNamespace",
+      "local_name": "xlinkNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.xlinkNamespace"
+      }
+    },
+    "xml-namespace": {
+      "spec": "infra",
+      "id": "xml-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "XML namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.xmlNamespace",
+      "local_name": "xmlNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.xmlNamespace"
+      }
+    },
+    "xmlns-namespace": {
+      "spec": "infra",
+      "id": "xmlns-namespace",
+      "old_ids": [],
+      "link_texts": [
+        "XMLNS namespace"
+      ],
+      "dfn_type": "dfn",
+      "dfn_for": [],
+      "lean_name": "Infra.xmlnsNamespace",
+      "local_name": "xmlnsNamespace",
+      "module": "Infra.Generated",
+      "kind": "const",
+      "type": "String",
+      "params": [],
+      "return_type": "String",
+      "effect": "pure",
+      "error_type": null,
+      "manual": null,
+      "member_of": null,
+      "ctor": null,
+      "field_name": null,
+      "elem_fn": null,
+      "list_helper": null,
+      "fields": null,
+      "ctors": null,
+      "context_params": [],
+      "data_lean_attrs": {
+        "data-lean-kind": "const",
+        "data-lean-module": "Infra.Generated",
+        "data-lean-name": "Infra.xmlnsNamespace"
+      }
+    }
+  },
+  "pred_deps": {
+    "Infra.isSurrogate": [
+      "Infra.isLeadingSurrogate",
+      "Infra.isTrailingSurrogate"
+    ],
+    "Infra.isScalarValue": [
+      "Infra.isSurrogate"
+    ],
+    "Infra.isC0ControlOrSpace": [
+      "Infra.isC0Control"
+    ],
+    "Infra.isControl": [
+      "Infra.isC0Control"
+    ],
+    "Infra.isASCIIUpperHexDigit": [
+      "Infra.isASCIIDigit"
+    ],
+    "Infra.isASCIILowerHexDigit": [
+      "Infra.isASCIIDigit"
+    ],
+    "Infra.isASCIIHexDigit": [
+      "Infra.isASCIIUpperHexDigit",
+      "Infra.isASCIILowerHexDigit"
+    ],
+    "Infra.isASCIIAlpha": [
+      "Infra.isASCIIUpperAlpha",
+      "Infra.isASCIILowerAlpha"
+    ],
+    "Infra.isASCIIAlphanumeric": [
+      "Infra.isASCIIDigit",
+      "Infra.isASCIIAlpha"
+    ],
+    "Infra.isASCIIString": [
+      "Infra.isASCIICodePoint"
+    ],
+    "Infra.isScalarValueString": [
+      "Infra.isScalarValue"
+    ],
+    "Infra.isSetSuperset": [
+      "Infra.isSetSubset"
+    ],
+    "Infra.isSetUnorderedEqual": [
+      "Infra.isSetSubset",
+      "Infra.isSetSuperset"
+    ]
+  }
+}

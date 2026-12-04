@@ -9,6 +9,7 @@ Translation: ja https://triple-underscore.github.io/infra-ja.html
 Translation: zh-Hans https://htmlspecs.com/infra/
 Translation: ko https://ko.htmlspecs.com/infra/
 Required IDs: tracking-vector
+Lean-Namespace: Infra
 </pre>
 
 <pre class=anchors>
@@ -709,7 +710,7 @@ Standard that should be reported and addressed.
 
 <h3 id=identity-and-equality>Identity and equality</h3>
 
-<p>A value |a| <dfn export lt="is|identical to">is</dfn> (or is <a for=/>identical to</a>) a value
+<p>A value |a| <dfn export lt="is|identical to" lean-kind="algorithm" lean-manual="Infra.isIdentical">is</dfn> (or is <a for=/>identical to</a>) a value
 |b| if they are the same value. For values of primitive data types this means that they have the
 same contents, e.g., two <a for=/>strings</a> are identical when they consist of the same sequence
 of <a>code units</a>. For values of other data types, such as <a for=/>lists</a>,
@@ -717,13 +718,13 @@ of <a>code units</a>. For values of other data types, such as <a for=/>lists</a>
 that were created separately are never identical to each other, even if their contents are the
 same.
 
-<p>A data type has an <dfn export>equality</dfn>, which is an algorithm that takes two values of
+<p>A data type has an <dfn export lean-kind="algorithm" lean-manual="Infra.isEqual">equality</dfn>, which is an algorithm that takes two values of
 that data type and returns a <a>boolean</a>. Unless defined otherwise, a data type's
 <a>equality</a> returns true if the two values are <a for=/>identical to</a> each other; otherwise
 false. This standard defines a different <a>equality</a> for <a for=/>lists</a>,
 <a for=/>maps</a>, and <a>tuples</a>.
 
-<p>A value |a| <dfn export lt="equal|equals">equals</dfn> (or is <a for=/>equal</a> to) a value |b|
+<p>A value |a| <dfn export lt="equal|equals" lean-kind="algorithm" lean-manual="Infra.isEqual">equals</dfn> (or is <a for=/>equal</a> to) a value |b|
 if |a| <a for=/>is</a> |b|, or if |a| and |b| are of the same data type and that data type's
 <a>equality</a> returns true given |a| and |b|.
 
@@ -769,7 +770,7 @@ if |a| <a for=/>is</a> |b|, or if |a| and |b| are of the same data type and that
 </div>
 
 
-<h2 id=primitive-data-types>Primitive data types</h2>
+<h2 id=primitive-data-types lean>Primitive data types</h2>
 
 <h3 id=nulls>Nulls</h3>
 
@@ -783,7 +784,7 @@ JavaScript <b>null</b> value. [[!ECMA-262]]
 
 <h3 id=booleans>Booleans</h3>
 
-<p>A <dfn export>boolean</dfn> is either true or false.
+<p>A <dfn export lean-kind="type" lean-manual="Bool">boolean</dfn> is either true or false.
 
 <p class=example id=example-boolean>Let <var ignore>elementSeen</var> be false.
 
@@ -796,19 +797,19 @@ more guidance here around types and mathematical operations. Help appreciated!
 
 <hr>
 
-<p>An <dfn export>8-bit unsigned integer</dfn> is an integer in the range 0 to 255 (0 to
+<p>An <dfn export lean-kind="type" lean-manual="UInt8">8-bit unsigned integer</dfn> is an integer in the range 0 to 255 (0 to
 2<sup>8</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>16-bit unsigned integer</dfn> is an integer in the range 0 to 65535 (0 to
+<p>A <dfn export lean-kind="type" lean-manual="UInt16">16-bit unsigned integer</dfn> is an integer in the range 0 to 65535 (0 to
 2<sup>16</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>32-bit unsigned integer</dfn> is an integer in the range 0 to 4294967295 (0 to
+<p>A <dfn export lean-kind="type" lean-manual="UInt32">32-bit unsigned integer</dfn> is an integer in the range 0 to 4294967295 (0 to
 2<sup>32</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>64-bit unsigned integer</dfn> is an integer in the range 0 to 18446744073709551615
+<p>A <dfn export lean-kind="type" lean-manual="UInt64">64-bit unsigned integer</dfn> is an integer in the range 0 to 18446744073709551615
 (0 to 2<sup>64</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>128-bit unsigned integer</dfn> is an integer in the range 0 to
+<p>A <dfn export lean-kind="type" lean-manual="Infra.UInt128">128-bit unsigned integer</dfn> is an integer in the range 0 to
 340282366920938463463374607431768211455 (0 to 2<sup>128</sup> &minus; 1), inclusive.
 
 <p class=example id=example-128-bit-unsigned-integer>An IPv6 address is an
@@ -816,16 +817,16 @@ more guidance here around types and mathematical operations. Help appreciated!
 
 <hr>
 
-<p>An <dfn export>8-bit signed integer</dfn> is an integer in the range &minus;128 to 127
+<p>An <dfn export lean-kind="type" lean-manual="Int8">8-bit signed integer</dfn> is an integer in the range &minus;128 to 127
 (&minus;2<sup>7</sup> to 2<sup>7</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>16-bit signed integer</dfn> is an integer in the range &minus;32768 to 32767
+<p>A <dfn export lean-kind="type" lean-manual="Int16">16-bit signed integer</dfn> is an integer in the range &minus;32768 to 32767
 (&minus;2<sup>15</sup> to 2<sup>15</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>32-bit signed integer</dfn> is an integer in the range &minus;2147483648 to
+<p>A <dfn export lean-kind="type" lean-manual="Int32">32-bit signed integer</dfn> is an integer in the range &minus;2147483648 to
 2147483647 (&minus;2<sup>31</sup> to 2<sup>31</sup> &minus; 1), inclusive.
 
-<p>A <dfn export>64-bit signed integer</dfn> is an integer in the range &minus;9223372036854775808
+<p>A <dfn export lean-kind="type" lean-manual="Int64">64-bit signed integer</dfn> is an integer in the range &minus;9223372036854775808
 to 9223372036854775807 (&minus;2<sup>63</sup> to 2<sup>63</sup> &minus; 1), inclusive.
 
 <hr>
@@ -835,9 +836,9 @@ to 9223372036854775807 (&minus;2<sup>63</sup> to 2<sup>63</sup> &minus; 1), incl
 
 <h3 id=bytes>Bytes</h3>
 
-<p>A <dfn export>byte</dfn> is a sequence of eight bits and is represented as "<code>0x</code>"
+<p>A <dfn export lean-kind="type" lean-manual="UInt8">byte</dfn> is a sequence of eight bits and is represented as "<code>0x</code>"
 followed by two <a>ASCII upper hex digits</a>, in the range 0x00 to 0xFF, inclusive. A <a>byte</a>'s
-<dfn export for=byte>value</dfn> is its underlying number.
+<dfn export for=byte lean-kind="algorithm" lean-manual="Infra.byteValue">value</dfn> is its underlying number.
 
 <p class=example id=example-byte-value>0x40 is a <a>byte</a> whose <a for=byte>value</a> is 64.
 
@@ -854,7 +855,7 @@ section of <cite>ASCII format for Network Interchange</cite>, between parenthese
 
 <h3 id=byte-sequences>Byte sequences</h3>
 
-<p>A <dfn export>byte sequence</dfn> is a sequence of <a>bytes</a>, represented as a space-separated
+<p>A <dfn export lean-kind="type" lean-manual="Infra.ByteSequence">byte sequence</dfn> is a sequence of <a>bytes</a>, represented as a space-separated
 sequence of bytes. Byte sequences with bytes in the range 0x20 (SP) to 0x7E (~), inclusive, can
 alternately be written as a string, but using backticks instead of quotation marks, to avoid
 confusion with an actual <a>string</a>.
@@ -869,16 +870,16 @@ confusion with an actual <a>string</a>.
 <cite>Encoding</cite> is encouraged. In rare circumstances <a>isomorphic encode</a> might be needed.
 [[ENCODING]]
 
-<p>A <a>byte sequence</a>'s <dfn export for="byte sequence">length</dfn> is the number of
+<p>A <a>byte sequence</a>'s <dfn export for="byte sequence" lean-kind="algorithm" lean-manual="Infra.byteSequenceLength">length</dfn> is the number of
 <a>bytes</a> it contains.
 
-<p>To <dfn export>byte-lowercase</dfn> a <a>byte sequence</a>, increase each <a>byte</a> it
+<p>To <dfn export lean-elem-fn="byteLower">byte-lowercase</dfn> a <a>byte sequence</a>, increase each <a>byte</a> it
 contains, in the range 0x41 (A) to 0x5A (Z), inclusive, by 0x20.
 
-<p>To <dfn export>byte-uppercase</dfn> a <a>byte sequence</a>, subtract each <a>byte</a> it
+<p>To <dfn export lean-elem-fn="byteUpper">byte-uppercase</dfn> a <a>byte sequence</a>, subtract each <a>byte</a> it
 contains, in the range 0x61 (a) to 0x7A (z), inclusive, by 0x20.
 
-<p>A <a>byte sequence</a> <var>A</var> is a <dfn export>byte-case-insensitive</dfn> match for a
+<p>A <a>byte sequence</a> <var>A</var> is a <dfn export lean-name="isByteCaseInsensitive">byte-case-insensitive</dfn> match for a
 <a>byte sequence</a> <var>B</var>, if the <a>byte-lowercase</a> of <var>A</var> is the
 <a>byte-lowercase</a> of <var>B</var>.
 
@@ -888,7 +889,7 @@ sequence of <a>bytes</a>.
 <hr>
 
 <p>A <a>byte sequence</a> <var>potentialPrefix</var> is a
-<dfn export for="byte sequence">prefix</dfn> of a <a>byte sequence</a> <var>input</var> if the
+<dfn export for="byte sequence" lean-name="isByteSequencePrefix">prefix</dfn> of a <a>byte sequence</a> <var>input</var> if the
 following steps return true:
 
 <ol>
@@ -896,6 +897,9 @@ following steps return true:
 
  <li>
   <p><a>While</a> true:
+
+  <p class=note>Termination: each continuing iteration strictly decreases
+  <var>potentialPrefix</var>'s <a for="byte sequence">length</a> &minus; <var>i</var>.
 
   <ol>
    <li><p>If <var>i</var> is greater than or equal to <var>potentialPrefix</var>'s
@@ -916,11 +920,11 @@ following steps return true:
  </li>
 </ol>
 
-<p>"<var>input</var> <dfn export for="byte sequence" lt="starts with|start with">starts with</dfn>
+<p>"<var>input</var> <dfn export for="byte sequence" lt="starts with|start with" lean-name="byteSequenceStartsWith">starts with</dfn>
 <var>potentialPrefix</var>" can be used as a synonym for "<var>potentialPrefix</var> is a
 <a for="byte sequence">prefix</a> of <var>input</var>".
 
-<p>A <a>byte sequence</a> <var>a</var> is <dfn export>byte less than</dfn> a <a>byte sequence</a>
+<p>A <a>byte sequence</a> <var>a</var> is <dfn export lean-name="isByteLessThan">byte less than</dfn> a <a>byte sequence</a>
 <var>b</var> if the following steps return true:
 
 <ol>
@@ -941,7 +945,7 @@ following steps return true:
 <hr>
 
 <div algorithm>
-<p>To <dfn export>isomorphic decode</dfn> a <a>byte sequence</a> <var>input</var>, return a
+<p>To <dfn export lean-ret="IsomorphicString">isomorphic decode</dfn> a <a>byte sequence</a> <var>input</var>, return a
 <a>string</a> whose <a for=string>code point length</a> is equal to <var>input</var>'s
 <a for="byte sequence">length</a> and whose <a>code points</a> have the same
 <a for="code point">values</a> as the <a for=byte>values</a> of <var>input</var>'s <a>bytes</a>, in
@@ -949,11 +953,11 @@ the same order.
 </div>
 
 
-<h3 id=code-points>Code points</h3>
+<h3 id=code-points lean-kind="set" lean-params="{C : Type} [CharLike C] (c : C)">Code points</h3>
 
-<p>A <dfn export lt="code point|character">code point</dfn> is a Unicode code point and is
+<p>A <dfn export lt="code point|character" lean-kind="type" lean-manual="Infra.CodePoint">code point</dfn> is a Unicode code point and is
 represented as "U+" followed by four-to-six <a>ASCII upper hex digits</a>, in the range U+0000 to
-U+10FFFF, inclusive. A <a>code point</a>'s <dfn export for="code point">value</dfn> is its
+U+10FFFF, inclusive. A <a>code point</a>'s <dfn export for="code point" lean-kind="algorithm" lean-manual="Infra.codePointValue">value</dfn> is its
 underlying number.
 
 <p>A <a>code point</a> may be followed by its name, by its rendered form between parentheses when it
@@ -986,7 +990,7 @@ U+DFFF, inclusive.
 
 <p>A <dfn export>surrogate</dfn> is a <a>leading surrogate</a> or a <a>trailing surrogate</a>.
 
-<p>A <dfn export>scalar value</dfn> is a <a>code point</a> that is not a <a>surrogate</a>.
+<p>A <dfn export lean-value-type="Char">scalar value</dfn> is a <a>code point</a> that is not a <a>surrogate</a>.
 
 <p>A <dfn export>noncharacter</dfn> is a <a>code point</a> that is in the range U+FDD0 to U+FDEF,
 inclusive, or U+FFFE, U+FFFF, U+1FFFE, U+1FFFF, U+2FFFE, U+2FFFF, U+3FFFE, U+3FFFF, U+4FFFE,
@@ -1053,8 +1057,8 @@ U+007A (z), inclusive.
 
 <h3 id=strings>Strings</h3>
 
-<p>A <dfn export lt="string|JavaScript string">string</dfn> is a sequence of
-<a for=/>16-bit unsigned integers</a>, also known as <dfn export lt="code unit">code units</dfn>. A
+<p>A <dfn export lt="string|JavaScript string" lean-kind="type" lean-manual="Infra.JSString">string</dfn> is a sequence of
+<a for=/>16-bit unsigned integers</a>, also known as <dfn export lt="code unit" lean-kind="type" lean-manual="Infra.CodeUnit">code units</dfn>. A
 <a>string</a> is also known as a <a id="javascript-string">JavaScript string</a>.
 <a for=/>Strings</a> are denoted by double quotes and monospace font.
 
@@ -1075,11 +1079,11 @@ leaving them effectively as-is.
 would consist of the <a>code points</a> U+1F4A9 and U+D800.
 
 <p>A <a>string</a>'s
-<dfn export for="string,JavaScript string,ASCII string,isomorphic string,scalar value string" id=string-length oldids=javascript-string-length>length</dfn>
+<dfn export for="string,JavaScript string,ASCII string,isomorphic string,scalar value string" id=string-length oldids=javascript-string-length lean-kind="algorithm" lean-manual="Infra.stringLength">length</dfn>
 is the number of <a>code units</a> it contains.
 
 <p>A <a>string</a>'s
-<dfn export for="string,JavaScript string,ASCII string,isomorphic string,scalar value string">code point length</dfn> is the number
+<dfn export for="string,JavaScript string,ASCII string,isomorphic string,scalar value string" lean-kind="algorithm" lean-manual="Infra.stringCodePointLength">code point length</dfn> is the number
 of <a>code points</a> it contains.
 
 <hr>
@@ -1088,13 +1092,13 @@ of <a>code points</a> it contains.
 this specification defines <a>ASCII strings</a>, <a>isomorphic strings</a>, and
 <a>scalar value strings</a>. Using these improves clarity in specifications.
 
-<p>An <dfn export>ASCII string</dfn> is a <a>string</a> whose <a>code points</a> are all
+<p>An <dfn export lean-name="isASCIIString" lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)" lean-refined-type="ASCIIString">ASCII string</dfn> is a <a>string</a> whose <a>code points</a> are all
 <a>ASCII code points</a>.
 
-<p>An <dfn export>isomorphic string</dfn> is a <a>string</a> whose <a>code points</a> are all in the
+<p>An <dfn export lean-name="isIsomorphicString" lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)" lean-refined-type="IsomorphicString">isomorphic string</dfn> is a <a>string</a> whose <a>code points</a> are all in the
 range U+0000 NULL to U+00FF (ÿ), inclusive.
 
-<p>A <dfn export>scalar value string</dfn> is a <a>string</a> whose <a>code points</a> are all
+<p>A <dfn export lean-name="isScalarValueString" lean-value-type="String">scalar value string</dfn> is a <a>string</a> whose <a>code points</a> are all
 <a>scalar values</a>.
 
 <p class=note>A <a>scalar value string</a> is useful for any kind of I/O or other kind of operation
@@ -1103,7 +1107,7 @@ where <a>UTF-8 encode</a> comes into play.
 
 <hr>
 
-<p>To <dfn export for="string,JavaScript string" id=javascript-string-convert>convert</dfn> a
+<p>To <dfn export for="string,JavaScript string" id=javascript-string-convert lean-name="convertToScalarValueString">convert</dfn> a
 <a>string</a> into a <a>scalar value string</a>, replace any <a>surrogates</a> with U+FFFD (�).
 
 <div class=note>
@@ -1124,7 +1128,7 @@ where <a>UTF-8 encode</a> comes into play.
 
 <hr>
 
-<p>A <a>string</a> <var>a</var> <dfn export for=string lt="is|identical to">is</dfn> or is
+<p>A <a>string</a> <var>a</var> <dfn export for=string lt="is|identical to" lean-kind="algorithm" lean-manual="Infra.stringIs">is</dfn> or is
 <a for=string>identical to</a> a <a>string</a> <var>b</var> if it consists of the same sequence of
 <a>code units</a>.
 
@@ -1137,7 +1141,7 @@ point encoding choices, such as normalization form or the order of combining mar
 are visually or even canonically equivalent according to <cite>Unicode</cite> might still not be
 <a for=string>identical to</a> each other. [[HTML]] [[UNICODE]]
 
-<p>A <a>string</a> <var>potentialPrefix</var> is a <dfn export>code unit prefix</dfn> of a
+<p>A <a>string</a> <var>potentialPrefix</var> is a <dfn export lean-name="isCodeUnitPrefix">code unit prefix</dfn> of a
 <a>string</a> <var>input</var> if the following steps return true:
 
 <ol>
@@ -1145,6 +1149,9 @@ are visually or even canonically equivalent according to <cite>Unicode</cite> mi
 
  <li>
   <p><a>While</a> true:
+
+  <p class=note>Termination: each continuing iteration strictly decreases
+  <var>potentialPrefix</var>'s <a for=string>length</a> &minus; <var>i</var>.
 
   <ol>
    <li><p>If <var>i</var> is greater than or equal to <var>potentialPrefix</var>'s
@@ -1167,7 +1174,7 @@ are visually or even canonically equivalent according to <cite>Unicode</cite> mi
 
 <p>When it is clear from context that <a>code units</a> are in play, e.g., because one of the
 strings is a literal containing only characters that are in the range U+0020 SPACE to U+007E (~),
-"<var>input</var> <dfn export for="string">starts with</dfn> <var>potentialPrefix</var>" can be used
+"<var>input</var> <dfn export for="string" lean-name="stringStartsWith">starts with</dfn> <var>potentialPrefix</var>" can be used
 as a synonym for "<var>potentialPrefix</var> is a <a>code unit prefix</a> of <var>input</var>".
 
 <p class=example id=code-unit-prefix-example>With unknown values, it is good to be explicit:
@@ -1175,7 +1182,7 @@ as a synonym for "<var>potentialPrefix</var> is a <a>code unit prefix</a> of <va
 literal, we can use plainer language: <var>userInput</var> <a for="string">starts with</a>
 "<code>!</code>".
 
-<p>A <a>string</a> <var>potentialSuffix</var> is a <dfn export>code unit suffix</dfn> of a
+<p>A <a>string</a> <var>potentialSuffix</var> is a <dfn export lean-name="isCodeUnitSuffix">code unit suffix</dfn> of a
 <a>string</a> <var>input</var> if the following steps return true:
 
 <ol>
@@ -1183,6 +1190,9 @@ literal, we can use plainer language: <var>userInput</var> <a for="string">start
 
  <li>
   <p><a>While</a> true:
+
+  <p class=note>Termination: each continuing iteration strictly decreases
+  <var>potentialSuffix</var>'s <a for=string>length</a> + 1 &minus; <var>i</var>.
 
   <ol>
    <li><p>Let <var>potentialSuffixIndex</var> be <var>potentialSuffix</var>'s
@@ -1209,7 +1219,7 @@ literal, we can use plainer language: <var>userInput</var> <a for="string">start
 
 <p>When it is clear from context that <a>code units</a> are in play, e.g., because one of the
 strings is a literal containing only characters that are in the range U+0020 SPACE to U+007E (~),
-"<var>input</var> <dfn export for=string>ends with</dfn> <var>potentialSuffix</var>" can be used as
+"<var>input</var> <dfn export for=string lean-name="stringEndsWith">ends with</dfn> <var>potentialSuffix</var>" can be used as
 a synonym for "<var>potentialSuffix</var> is a <a>code unit suffix</a> of <var>input</var>".
 
 <p class=example id=code-unit-suffix-example>With unknown values, it is good to be explicit:
@@ -1219,7 +1229,7 @@ literal, we can use plainer language: <var>domain</var> <a for=string>ends with<
 
 <hr>
 
-<p>A <a>string</a> <var>a</var> is <dfn export>code unit less than</dfn> a <a>string</a>
+<p>A <a>string</a> <var>a</var> is <dfn export lean-name="isCodeUnitLessThan">code unit less than</dfn> a <a>string</a>
 <var>b</var> if the following steps return true:
 
 <ol>
@@ -1250,13 +1260,13 @@ code unit 0xFF5E, while the smiley is composed of two code units 0xD83D and 0XDE
 
 <hr>
 
-<p>The <dfn export>code unit substring</dfn> from <var>start</var> with length <var>length</var>
+<p>The <dfn export lean-params="(start : Nat) (length : Nat) (string : JSString)" lean-ret="JSString">code unit substring</dfn> from <var>start</var> with length <var>length</var>
 within a <a>string</a> <var>string</var> is determined as follows:
 
 <ol>
- <li><p><a>Assert</a>: <var>start</var> and <var>length</var> are nonnegative.</p></li>
+ <li lean-ignore><p><a>Assert</a>: <var>start</var> and <var>length</var> are nonnegative.</p></li>
 
- <li><p><a>Assert</a>: <var>start</var> + <var>length</var> is less than or equal to
+ <li lean-ignore><p><a>Assert</a>: <var>start</var> + <var>length</var> is less than or equal to
  <var>string</var>'s <a for=string>length</a>.</p></li>
 
  <li><p>Let <var>result</var> be the empty string.</p></li>
@@ -1268,12 +1278,12 @@ within a <a>string</a> <var>string</var> is determined as follows:
  <li><p>Return <var>result</var>.</li>
 </ol>
 
-<p>The <dfn export lt="code unit substring by positions">code unit substring</dfn> from
+<p>The <dfn export lt="code unit substring by positions" lean-params="(start : Nat) (end_ : Nat) (string : JSString)" lean-ret="JSString">code unit substring</dfn> from
 <var>start</var> to <var>end</var> within a <a>string</a> <var>string</var> is the <a>code
 unit substring</a> from <var>start</var> with length <var>end</var> &minus; <var>start</var> within
 <var>string</var>.
 
-<p>The <dfn export lt="code unit substring to the end of the string">code unit substring</dfn> from
+<p>The <dfn export lt="code unit substring to the end of the string" lean-name="codeUnitSubstringToEnd" lean-params="(start : Nat) (string : JSString)" lean-ret="JSString">code unit substring</dfn> from
 <var>start</var> to the end of a <a>string</a> <var>string</var> is the
 <a lt="code unit substring by positions">code unit substring</a> from <var>start</var> to
 <var>string</var>'s <a for=string>length</a> within <var>string</var>.
@@ -1288,13 +1298,13 @@ is then formed by the code units between these positions. That explains why, for
 <a lt="code unit substring by positions">code unit substring</a> from 0 to 0 within the empty string
 is the empty string, even though there is no code unit at index 0 within the empty string.
 
-<p>The <dfn export>code point substring</dfn> within a <a>string</a> <var>string</var> from
+<p>The <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (string : S) (start : Nat) (length : Nat)" lean-ret="S">code point substring</dfn> within a <a>string</a> <var>string</var> from
 <var>start</var> with length <var>length</var> is determined as follows:
 
 <ol>
- <li><p><a>Assert</a>: <var>start</var> and <var>length</var> are nonnegative.</p></li>
+ <li lean-ignore><p><a>Assert</a>: <var>start</var> and <var>length</var> are nonnegative.</p></li>
 
- <li><p><a>Assert</a>: <var>start</var> + <var>length</var> is less than or equal to
+ <li lean-ignore><p><a>Assert</a>: <var>start</var> + <var>length</var> is less than or equal to
  <var>string</var>'s <a for=string>code point length</a>.</p></li>
 
  <li><p>Let <var>result</var> be the empty string.</p></li>
@@ -1306,12 +1316,12 @@ is the empty string, even though there is no code unit at index 0 within the emp
  <li><p>Return <var>result</var>.</li>
 </ol>
 
-<p>The <dfn export lt="code point substring by positions">code point substring</dfn> from
+<p>The <dfn export lt="code point substring by positions" lean-params="{S C : Type} [StringLike S C] [CharLike C] (start : Nat) (end_ : Nat) (string : S)" lean-ret="S">code point substring</dfn> from
 <var>start</var> to <var>end</var> within a <a>string</a> <var>string</var> is the
 <a>code point substring</a> within <var>string</var> from <var>start</var> with length
 <var>end</var> &minus; <var>start</var>.
 
-<p>The <dfn export lt="code point substring to the end of the string">code point substring</dfn>
+<p>The <dfn export lt="code point substring to the end of the string" lean-name="codePointSubstringToEnd" lean-params="{S C : Type} [StringLike S C] [CharLike C] (start : Nat) (string : S)" lean-ret="S">code point substring</dfn>
 from <var>start</var> to the end of a <a>string</a> <var>string</var> is the
 <a lt="code point substring by positions">code point substring</a> from <var>start</var> to
 <var>string</var>'s <a for=string>code point length</a> within <var>string</var>.
@@ -1338,13 +1348,13 @@ the <a for="code point">values</a> of <var>input</var>'s <a>code points</a>, in 
 
 <hr>
 
-<p>To <dfn export>ASCII lowercase</dfn> a <a>string</a>, replace all <a>ASCII upper alphas</a> in
+<p>To <dfn export lean-elem-fn="asciiLowerChar" lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">ASCII lowercase</dfn> a <a>string</a>, replace all <a>ASCII upper alphas</a> in
 the <a>string</a> with their corresponding <a>code point</a> in <a>ASCII lower alpha</a>.
 
-<p>To <dfn export>ASCII uppercase</dfn> a <a>string</a>, replace all <a>ASCII lower alphas</a> in
+<p>To <dfn export lean-elem-fn="asciiUpperChar" lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">ASCII uppercase</dfn> a <a>string</a>, replace all <a>ASCII lower alphas</a> in
 the <a>string</a> with their corresponding <a>code point</a> in <a>ASCII upper alpha</a>.
 
-<p>A <a>string</a> <var>A</var> is an <dfn export>ASCII case-insensitive</dfn> match for a
+<p>A <a>string</a> <var>A</var> is an <dfn export lean-name="isASCIICaseInsensitive" lean-params="{S C : Type} [StringLike S C] [CharLike C] (A : S) (B : S)">ASCII case-insensitive</dfn> match for a
 <a>string</a> <var>B</var>, if the <a>ASCII lowercase</a> of <var>A</var> is the
 <a>ASCII lowercase</a> of <var>B</var>.
 
@@ -1357,7 +1367,7 @@ for <var>input</var>.
 </div>
 
 <div algorithm>
-<p>To <dfn export>ASCII decode</dfn> a <a>byte sequence</a> <var>input</var>, run these steps:
+<p>To <dfn export lean-ret="ASCIIString">ASCII decode</dfn> a <a>byte sequence</a> <var>input</var>, run these steps:
 
 <ol>
  <li><p><a>Assert</a>: all bytes in <var>input</var> are <a>ASCII bytes</a>.
@@ -1371,17 +1381,17 @@ for <var>input</var>.
 
 <hr>
 
-<p>To <dfn export>strip newlines</dfn> from a <a>string</a>, remove any U+000A LF and U+000D CR
+<p>To <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">strip newlines</dfn> from a <a>string</a>, remove any U+000A LF and U+000D CR
 <a>code points</a> from the <a>string</a>.
 
-<p>To <dfn export>normalize newlines</dfn> in a <a>string</a>, replace every U+000D CR U+000A LF
+<p>To <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">normalize newlines</dfn> in a <a>string</a>, replace every U+000D CR U+000A LF
 <a>code point</a> pair with a single U+000A LF <a>code point</a>, and then replace every remaining
 U+000D CR <a>code point</a> with a U+000A LF <a>code point</a>.
 
-<p>To <dfn export>strip leading and trailing ASCII whitespace</dfn> from a <a>string</a>, remove all
+<p>To <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">strip leading and trailing ASCII whitespace</dfn> from a <a>string</a>, remove all
 <a>ASCII whitespace</a> that are at the start or the end of the <a>string</a>.
 
-<p>To <dfn export>strip and collapse ASCII whitespace</dfn> in a <a>string</a>, replace any sequence
+<p>To <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">strip and collapse ASCII whitespace</dfn> in a <a>string</a>, replace any sequence
 of one or more consecutive <a>code points</a> that are <a>ASCII whitespace</a> in the <a>string</a>
 with a single U+0020 SPACE <a>code point</a>, and then remove any leading and trailing
 <a>ASCII whitespace</a> from that string.
@@ -1389,8 +1399,8 @@ with a single U+0020 SPACE <a>code point</a>, and then remove any leading and tr
 <hr>
 
 <p>To <dfn export lt="collect a sequence of code points|collecting a sequence of code
-points">collect a sequence of <a>code points</a></dfn> meeting a condition <var>condition</var> from
-a <a>string</a> <var>input</var>, given a <dfn export for="string">position variable</dfn>
+points" lean-name="collectCodePoints" lean-params="{S C : Type} [StringLike S C] (condition : C → Bool) (input : S) (position : Nat)" lean-ret="S">collect a sequence of <a>code points</a></dfn> meeting a condition <var>condition</var> from
+a <a>string</a> <var>input</var>, given a <dfn export for="string" lean-kind="type" lean-manual="Infra.PositionVar">position variable</dfn>
 <var>position</var> tracking the position of the calling algorithm within <var>input</var>:</p>
 
 <ol>
@@ -1400,6 +1410,9 @@ a <a>string</a> <var>input</var>, given a <dfn export for="string">position vari
   <p>While <var>position</var> doesn't point past the end of <var>input</var> and the
   <a>code point</a> at <var>position</var> within <var>input</var> meets the condition
   <var>condition</var>:
+
+  <p class=note>Termination: each iteration strictly decreases the number of remaining
+  <a>code points</a> in <var>input</var>.
 
   <ol>
    <li><p>Append that <a>code point</a> to the end of <var>result</var>.
@@ -1414,14 +1427,14 @@ a <a>string</a> <var>input</var>, given a <dfn export for="string">position vari
 <p class=note>In addition to returning the collected <a>code points</a>, this algorithm updates the
 <a>position variable</a> in the calling algorithm.
 
-<p>To <dfn export>skip ASCII whitespace</dfn> within a <a>string</a> <var>input</var> given a
+<p>To <dfn export lean-params="{S C : Type} [StringLike S C] [CharLike C] (input : S) (position : Nat)">skip ASCII whitespace</dfn> within a <a>string</a> <var>input</var> given a
 <a>position variable</a> <var>position</var>, <a>collect a sequence of code points</a> that are
 <a>ASCII whitespace</a> from <var>input</var> given <var>position</var>. The collected
 <a>code points</a> are not used, but <var>position</var> is still updated.
 
 <hr>
 
-<p>To <dfn export lt="strictly split|strictly split a string">strictly split a <a>string</a></dfn>
+<p>To <dfn export lt="strictly split|strictly split a string" lean-params="{S C : Type} [StringLike S C] [CharLike C] (input : S) (delimiter : C)" lean-ret="List S">strictly split a <a>string</a></dfn>
 <var>input</var> on a particular delimiter <a>code point</a> <var>delimiter</var>:</p>
 
 <ol>
@@ -1438,8 +1451,11 @@ a <a>string</a> <var>input</var>, given a <dfn export for="string">position vari
  <li>
   <p>While <var>position</var> is not past the end of <var>input</var>:
 
+  <p class=note>Termination: each iteration advances <var>position</var> by at least 1 and
+  strictly decreases the number of remaining <a>code points</a> in <var>input</var>.
+
   <ol>
-   <li><p><a>Assert</a>: the <a>code point</a> at <var>position</var> within <var>input</var> is
+   <li lean-ignore><p><a>Assert</a>: the <a>code point</a> at <var>position</var> within <var>input</var> is
    <var>delimiter</var>.
 
    <li><p>Advance <var>position</var> by 1.
@@ -1459,7 +1475,7 @@ a <a>string</a> <var>input</var>, given a <dfn export for="string">position vari
 <a lt="split on commas">for commas</a> below, which are both more lenient in various ways involving
 interspersed <a>ASCII whitespace</a>.
 
-<p>To <dfn export lt="split on ASCII whitespace|split a string on ASCII whitespace">split a
+<p>To <dfn export lt="split on ASCII whitespace|split a string on ASCII whitespace" lean-params="{S C : Type} [StringLike S C] [CharLike C] (input : S)" lean-ret="List S">split a
 <a>string</a> <var>input</var> on ASCII whitespace</dfn>:
 
 <ol>
@@ -1472,6 +1488,10 @@ interspersed <a>ASCII whitespace</a>.
 
  <li>
   <p>While <var>position</var> is not past the end of <var>input</var>:
+
+  <p class=note>Termination: each iteration starts on a non-<a>ASCII whitespace</a>
+  <a>code point</a> and strictly decreases the number of remaining <a>code points</a> in
+  <var>input</var>.
 
   <ol>
    <li><p>Let <var>token</var> be the result of <a>collecting a sequence of code points</a> that are
@@ -1486,7 +1506,7 @@ interspersed <a>ASCII whitespace</a>.
  <li><p>Return <var>tokens</var>.
 </ol>
 
-<p>To <dfn export lt="split on commas|split a string on commas">split a <a>string</a>
+<p>To <dfn export lt="split on commas|split a string on commas" lean-params="{S C : Type} [StringLike S C] [CharLike C] (input : S)" lean-ret="List S">split a <a>string</a>
 <var>input</var> on commas</dfn>:
 
 <ol>
@@ -1497,6 +1517,10 @@ interspersed <a>ASCII whitespace</a>.
 
  <li>
   <p>While <var>position</var> is not past the end of <var>input</var>:
+
+  <p class=note>Termination: each iteration either reaches the end of <var>input</var> or advances
+  past a U+002C (,) <a>code point</a>, so each iteration strictly decreases the number of remaining
+  <a>code points</a> in <var>input</var>.
 
   <ol>
    <li>
@@ -1514,7 +1538,7 @@ interspersed <a>ASCII whitespace</a>.
     <p>If <var>position</var> is not past the end of <var>input</var>:
 
     <ol>
-     <li><p><a>Assert</a>: the <a>code point</a> at <var>position</var> within <var>input</var> is
+     <li lean-ignore><p><a>Assert</a>: the <a>code point</a> at <var>position</var> within <var>input</var> is
      U+002C (,).
 
      <li><p>Advance <var>position</var> by 1.
@@ -1526,7 +1550,7 @@ interspersed <a>ASCII whitespace</a>.
  <li><p>Return <var>tokens</var>.
 </ol>
 
-<p>To <dfn export for=string lt=concatenate|concatenation>concatenate</dfn> a <a for=/>list</a> of
+<p>To <dfn export for=string lt=concatenate|concatenation lean-name="stringConcatenate" lean-params="{S C : Type} [StringLike S C] (list : List S) (separator : Option S := none)" lean-ret="S">concatenate</dfn> a <a for=/>list</a> of
 <a for=/>strings</a> <var>list</var>, using an optional separator string <var>separator</var>, run
 these steps:
 
@@ -1551,23 +1575,23 @@ these steps:
 
 <h3 id=singleton>Singletons</h3>
 
-The following types can be used as inputs or outputs of algorithmic prose to improve comprehension.
+<p>The following types can be used as inputs or outputs of algorithmic prose to improve comprehension.
 They have no observable representation beyond their effect on the flow of any given algorithm, and
 they can only be compared with "is".
 
-<dl>
- <dt><dfn export>allowed</dfn>
+<dl lean-name="Singleton">
+ <dt><dfn export lean-ctor="allowed">allowed</dfn>
  <dd><p>Indicates that some operation is permitted, often used in opposition to <a>blocked</a>.
 
- <dt><dfn export>blocked</dfn>
+ <dt><dfn export lean-ctor="blocked">blocked</dfn>
  <dd><p>Indicates that some operation is not permitted, often used in opposition to
  <a>allowed</a>.
 
- <dt><dfn export>failure</dfn>
+ <dt><dfn export lean-ctor="failure">failure</dfn>
  <dd><p>Indicates that some operation did not proceed as expected, often used in opposition to
  <a>success</a> or in combination with a more concrete type.
 
- <dt><dfn export>success</dfn>
+ <dt><dfn export lean-ctor="success">success</dfn>
  <dd><p>Indicates that some operation proceeded as expected, often used in opposition to
  <a>failure</a>.
 </dl>
@@ -1600,7 +1624,7 @@ they can only be compared with "is".
 </div>
 
 
-<h2 id=data-structures>Data structures</h2>
+<h2 id=data-structures lean>Data structures</h2>
 
 <p>Conventionally, specifications have operated on a variety of vague specification-level data
 structures, based on shared understanding of their semantics. This generally works well, but can
@@ -1615,8 +1639,8 @@ for working with them, in order to create common ground.
 
 <h3 id=lists>Lists</h3>
 
-<p>A <dfn export>list</dfn> is a specification type consisting of a finite ordered sequence of
-<dfn export for=list,stack,queue,set lt=item>items</dfn>.
+<p>A <dfn export lean-kind="type" lean-manual="List">list</dfn> is a specification type consisting of a finite ordered sequence of
+<dfn export for=list,stack,queue,set lt=item lean-ignore>items</dfn>.
 
 <p>For notational convenience, a literal syntax can be used to express <a>lists</a>, by surrounding
 the list with U+00AB («) and U+00BB (»), and separating its <a for=list>items</a> with U+002C (,).
@@ -1665,10 +1689,10 @@ each |i| of |a|'s <a for=list>indices</a>; otherwise false.
 
 <hr>
 
-<p>To <dfn export for=list>append</dfn> to a <a>list</a> that is not an <a>ordered set</a> is to
+<p>To <dfn export for=list lean-kind="algorithm" lean-manual="Infra.listAppend" lean-params="{α : Type} (xs : List α) (item : α)" lean-ret="List α">append</dfn> to a <a>list</a> that is not an <a>ordered set</a> is to
 add the given <a for=list>item</a> to the end of the list.
 
-<p>To <dfn export for=list>extend</dfn> a <a>list</a> that is not an <a>ordered set</a> |A| with a
+<p>To <dfn export for=list lean-name="listExtend" lean-params="{α : Type} (A : List α) (B : List α)">extend</dfn> a <a>list</a> that is not an <a>ordered set</a> |A| with a
 <a>list</a> |B|, <a for=list>for each</a> |item| of |B|, <a for=list>append</a> |item| to |A|.
 
 <div class=example id=example-list-extend>
@@ -1684,10 +1708,10 @@ add the given <a for=list>item</a> to the end of the list.
  </ol>
 </div>
 
-<p>To <dfn export for=list>prepend</dfn> to a <a>list</a> that is not an <a>ordered set</a> is to
+<p>To <dfn export for=list lean-kind="algorithm" lean-manual="Infra.listPrepend">prepend</dfn> to a <a>list</a> that is not an <a>ordered set</a> is to
 add the given <a for=list>item</a> to the beginning of the list.
 
-<p>To <dfn export for=list>replace</dfn> within a <a>list</a> that is not an <a>ordered set</a> is
+<p>To <dfn export for=list lean-kind="algorithm" lean-manual="Infra.listReplace">replace</dfn> within a <a>list</a> that is not an <a>ordered set</a> is
 to replace all items from the list that match a given condition with the given <a for=list>item</a>,
 or do nothing if none do.
 
@@ -1695,17 +1719,17 @@ or do nothing if none do.
 below for <a for=set lt=append>ordered set append</a>, <a for=set>prepend</a>, and
 <a for=set>replace</a>.
 
-<p>To <dfn export for=list,set>insert</dfn> an <a for=list>item</a> into a <a>list</a> before an
+<p>To <dfn export for=list,set lean-kind="algorithm" lean-manual="Infra.listInsert">insert</dfn> an <a for=list>item</a> into a <a>list</a> before an
 index is to add the given item to the list between the given index &minus; 1 and the given index. If
 the given index is 0, then <a for=list>prepend</a> the given item to the list.
 
 <div algorithm>
-<p>To <dfn export for=list,set>remove</dfn> zero or more <a for=list>items</a> from a <a>list</a>:
+<p>To <dfn export for=list,set lean-name="listRemove" lean-params="{α : Type} (list : List α) (condition : α → Bool)">remove</dfn> zero or more <a for=list>items</a> matching <var>condition</var> from a <a>list</a> <var>list</var>:
 
 <ol>
  <li><p>Let |sizeBefore| be |list|'s <a for=list>size</a>.
 
- <li><p>Remove all items from the list that match a given condition, or do nothing if none do.
+ <li><p>Remove all items from <var>list</var> that match <var>condition</var>, or do nothing if none do.
 
  <li><p>Return true if |list|'s <a for=list>size</a> is less than |sizeBefore|; otherwise false.
 </ol>
@@ -1721,41 +1745,41 @@ the given index is 0, then <a for=list>prepend</a> the given item to the list.
  "<code>b</code>", "<code>ba</code>" ».
 </div>
 
-<p>To <dfn export for=list,stack,queue,set>empty</dfn> a <a>list</a> is to <a for=list>remove</a>
+<p>To <dfn export for=list,stack,queue,set lean-kind="algorithm" lean-manual="Infra.listEmpty">empty</dfn> a <a>list</a> is to <a for=list>remove</a>
 all of its <a for=list>items</a>.
 
-<p>A <a>list</a> <dfn export for=list,stack,queue,set lt=contain|exist>contains</dfn> an
+<p>A <a>list</a> <dfn export for=list,stack,queue,set lt=contain|exist lean-kind="algorithm" lean-manual="Infra.listContains">contains</dfn> an
 <a for=list>item</a> if one of the list's <a for=list>items</a> <a for=/>equals</a> that item. We
 can also denote this by saying that, for a <a>list</a> |list| and an index |index|,
 "|list|[|index|] <a for=list>exists</a>".
 
-<p>A <a>list</a>'s <dfn export for=list,stack,queue,set>size</dfn> is the number of
+<p>A <a>list</a>'s <dfn export for=list,stack,queue,set lean-kind="algorithm" lean-manual="Infra.listSize">size</dfn> is the number of
 <a for=list>items</a> the list <a for=list>contains</a>.
 
-<p>A <a>list</a> <dfn export for=list,stack,queue,set lt="is empty|is not empty">is empty</dfn> if
+<p>A <a>list</a> <dfn export for=list,stack,queue,set lt="is empty|is not empty" lean-kind="algorithm" lean-manual="Infra.listIsEmpty">is empty</dfn> if
 its <a for=list>size</a> is zero.
 
-<p>To <dfn export for=list,stack,queue,set lt="get the indices|indices">get the indices</dfn> of a
+<p>To <dfn export for=list,stack,queue,set lt="get the indices|indices" lean-name="listIndices" lean-params="{α : Type} (list : List α)" lean-ret="OrderedSet Nat">get the indices</dfn> of a
 <a>list</a>, return <a lt="the exclusive range">the range</a> from 0 to the list's
 <a for=list>size</a>, exclusive.
 
-<p>To <dfn export for=list,set lt="iterate|for each">iterate</dfn> over a <a>list</a>, performing a
+<p lean-ignore>To <dfn export for=list,set lt="iterate|for each">iterate</dfn> over a <a>list</a>, performing a
 set of steps on each <a for=list>item</a> in order, use phrasing of the form
 "<a for=list>For each</a> |item| of <var ignore>list</var>", and then operate on |item| in the
 subsequent prose.
 
 <div algorithm=slice>
-<p>To <dfn export for=list,stack,queue,set>slice</dfn> a <a>list</a> |list|, with an optional
+<p>To <dfn export for=list,stack,queue,set lean-name="listSlice" lean-params="{α : Type} [Inhabited α] (list : List α) (from_ : Nat := 0) (to : Nat := list.length)" lean-ret="List α">slice</dfn> a <a>list</a> |list|, with an optional
 integer <dfn export for=list/slice><var>from</var></dfn> (default 0) and an optional integer
 <dfn export for=list/slice><var>to</var></dfn> (default |list|'s <a for=list>size</a>), perform the
 following steps. They return a <a>list</a> of the same designation as |list|.
 
 <ol>
- <li><p><a>Assert</a>: |from| is greater than or equal to 0.
+ <li lean-ignore><p><a>Assert</a>: |from| is greater than or equal to 0.
 
- <li><p><a>Assert</a>: |to| is less than or equal to |list|'s <a for=list>size</a>.
+ <li lean-ignore><p><a>Assert</a>: |to| is less than or equal to |list|'s <a for=list>size</a>.
 
- <li><p><a>Assert</a>: |to| is greater than or equal to |from|.
+ <li lean-ignore><p><a>Assert</a>: |to| is greater than or equal to |from|.
 
  <li><p>Let |slice| be a new <a>list</a> of the same designation as |list|.
 
@@ -1767,7 +1791,7 @@ following steps. They return a <a>list</a> of the same designation as |list|.
 </div>
 
 <div algorithm>
-<p>To check if a <a>list</a> |list| <dfn export for=list>has duplicates</dfn>:
+<p>To check if a <a>list</a> |list| <dfn export for=list lean-name="listHasDuplicates" lean-params="{α : Type} [BEq α] (list : List α)">has duplicates</dfn>:
 
 <ol>
  <li><p>Let <var>seenItems</var> be « ».
@@ -1786,7 +1810,7 @@ following steps. They return a <a>list</a> of the same designation as |list|.
 </ol>
 </div>
 
-<p>To <dfn export for=list,stack,queue,set>clone</dfn> a <a>list</a> |list| is to return a
+<p>To <dfn export for=list,stack,queue,set lean-name="listClone" lean-params="{α : Type} [Inhabited α] (list : List α)">clone</dfn> a <a>list</a> |list| is to return a
 <a for=list>slice</a> of |list|.
 
 <p class=note>This is a "shallow clone", as the <a for=list>items</a> themselves are not cloned in
@@ -1798,18 +1822,18 @@ a new <a>ordered set</a> |clone|, so that <a for=set>replacing</a> "<code>a</cod
 "<code>foo</code>" in |clone| gives « "<code>foo</code>", "<code>b</code>", "<code>c</code>" »,
 while |original|[0] is still the <a>string</a> "<code>a</code>".
 
-<p>To <dfn export for=list,stack,queue,set>reverse</dfn> a <a>list</a> |list| is to create a new
+<p>To <dfn export for=list,stack,queue,set lean-name="listReverse" lean-params="{α : Type} (list : List α)">reverse</dfn> a <a>list</a> |list| is to create a new
 <a>list</a> |reversed|, of the same designation, and, <a for=list>for each</a> |item| of |list|,
 <a for=list>prepend</a> |item| to |reversed|.
 
-<p>To <dfn export for=list,stack,queue,set lt="sort in ascending order|sorting in ascending order|sort|sorting">sort in ascending order</dfn>
+<p>To <dfn export for=list,stack,queue,set lt="sort in ascending order|sorting in ascending order|sort|sorting" lean-kind="algorithm" lean-manual="Infra.listSortAscending">sort in ascending order</dfn>
 a <a>list</a> |list|, with a less than algorithm |lessThanAlgo|, is to create a new <a>list</a>
 |sorted|, containing the same <a for=list>items</a> as |list| but sorted so that according to
 |lessThanAlgo|, each item is less than the one following it, if any. For items that sort the same
 (i.e., for which |lessThanAlgo| returns false for both comparisons), their relative order in
 |sorted| must be the same as it was in |list|.
 
-<p>To <dfn export for=list,stack,queue,set lt="sort in descending order|sorting in descending order">sort in descending order</dfn>
+<p>To <dfn export for=list,stack,queue,set lt="sort in descending order|sorting in descending order" lean-kind="algorithm" lean-manual="Infra.listSortDescending">sort in descending order</dfn>
 a <a>list</a> |list|, with a less than algorithm |lessThanAlgo|, is to create a new <a>list</a>
 |sorted|, containing the same <a for=list>items</a> as |list| but sorted so that according to
 |lessThanAlgo|, each item is less than the one preceding it, if any. For items that sort the same
@@ -1832,17 +1856,17 @@ and provide an expanded vocabulary for manipulating <a>lists</a>. Whenever JavaS
 
 <h4 id=stacks>Stacks</h4>
 
-<p>Some <a>lists</a> are designated as <dfn export lt=stack>stacks</dfn>. A stack is a <a>list</a>,
+<p>Some <a>lists</a> are designated as <dfn export lt=stack lean-kind="type" lean-manual="Infra.Stack">stacks</dfn>. A stack is a <a>list</a>,
 but conventionally, the following operations are used to operate on it, instead of using
 <a for=list>append</a>, <a for=list>prepend</a>, or <a for=list>remove</a>.
 
-<p>To <dfn export for=stack>push</dfn> onto a <a>stack</a> is to <a for=list>append</a> to it.
+<p>To <dfn export for=stack lean-name="stackPush" lean-params="{α : Type} (xs : Stack α) (item : α)">push</dfn> onto a <a>stack</a> is to <a for=list>append</a> to it.
 
-<p>To <dfn export for=stack>pop</dfn> from a <a>stack</a>: if the <a>stack</a>
+<p>To <dfn export for=stack lean-kind="algorithm" lean-manual="Infra.stackPop">pop</dfn> from a <a>stack</a>: if the <a>stack</a>
 <a for=stack>is not empty</a>, then <a for=list>remove</a> its last <a for=stack>item</a> and return
 it; otherwise, return nothing.
 
-<p>To <dfn export for=stack>peek</dfn> into a <a>stack</a>: if the <a>stack</a>
+<p>To <dfn export for=stack lean-kind="algorithm" lean-manual="Infra.stackPeek">peek</dfn> into a <a>stack</a>: if the <a>stack</a>
 <a for=stack>is not empty</a>, then return its last <a for=stack>item</a>; otherwise, return
 nothing.
 
@@ -1851,13 +1875,13 @@ instead, a combination of <a>while</a> and <a for=stack>pop</a> is more appropri
 
 <h4 id=queues>Queues</h4>
 
-<p>Some <a>lists</a> are designated as <dfn export lt=queue>queues</dfn>. A queue is a <a>list</a>,
+<p>Some <a>lists</a> are designated as <dfn export lt=queue lean-kind="type" lean-manual="Infra.Queue">queues</dfn>. A queue is a <a>list</a>,
 but conventionally, the following operations are used to operate on it, instead of using
 <a for=list>append</a>, <a for=list>prepend</a>, or <a for=list>remove</a>.
 
-<p>To <dfn export for=queue>enqueue</dfn> in a <a>queue</a> is to <a for=list>append</a> to it.
+<p>To <dfn export for=queue lean-name="queueEnqueue" lean-params="{α : Type} (xs : Queue α) (item : α)">enqueue</dfn> in a <a>queue</a> is to <a for=list>append</a> to it.
 
-<p>To <dfn export for=queue>dequeue</dfn> from a <a>queue</a> is to <a for=list>remove</a> its first
+<p>To <dfn export for=queue lean-kind="algorithm" lean-manual="Infra.queueDequeue">dequeue</dfn> from a <a>queue</a> is to <a for=list>remove</a> its first
 <a for=queue>item</a> and return it, if the <a>queue</a> <a for=queue>is not empty</a>, or to return
 nothing if it is.
 
@@ -1866,7 +1890,7 @@ instead, a combination of <a>while</a> and <a for=queue>dequeue</a> is more appr
 
 <h4 id=sets>Sets</h4>
 
-<p>Some <a>lists</a> are designated as <dfn export lt="ordered set|set">ordered sets</dfn>. An
+<p>Some <a>lists</a> are designated as <dfn export lt="ordered set|set" lean-kind="type" lean-manual="Infra.OrderedSet">ordered sets</dfn>. An
 ordered set is a <a>list</a> with the additional semantic that it must not contain two
 <a for=set>items</a> that are <a for=/>equal</a>.
 
@@ -1876,7 +1900,7 @@ contents be consistent between browsers. In those cases where order is not impor
 ordered sets; implementations can optimize based on the fact that the order is not observable.
 
 <div algorithm>
-<p>To <dfn export for=set>create</dfn> a [=/set=], given a [=/list=] |input|:
+<p>To <dfn export for=set lean-name="setCreate" lean-params="{α : Type} [BEq α] (input : List α)" lean-ret="OrderedSet α">create</dfn> a [=/set=], given a [=/list=] |input|:
 
 <ol>
  <li><p>Let |result| be an empty [=/set=].
@@ -1885,61 +1909,103 @@ ordered sets; implementations can optimize based on the fact that the order is n
 </ol>
 </div>
 
-<p>To <dfn export for=set>append</dfn> to an <a>ordered set</a>: if the set <a for=list>contains</a>
-the given <a for=set>item</a>, then do nothing; otherwise, perform the normal <a>list</a>
-<a for=list>append</a> operation.
+<p>To <dfn export for=set lean-name="setAppend" lean-params="{α : Type} [BEq α] (set : OrderedSet α) (item : α)">append</dfn> an <a for=set>item</a> <var>item</var> to an <a>ordered set</a> <var>set</var>:
 
-<p>To <dfn export for=set>extend</dfn> an [=ordered set=] |A| with a [=list=] |B|, [=list/for each=]
+<ol>
+ <li><p>If <var>set</var> <a for=list>contains</a> <var>item</var>, then return <var>set</var>.
+ <li><p><a for=list>Append</a> <var>item</var> to <var>set</var>.
+ <li><p>Return <var>set</var>.
+</ol>
+
+<p>To <dfn export for=set lean-name="setExtend" lean-params="{α : Type} [BEq α] (A : OrderedSet α) (B : List α)">extend</dfn> an [=ordered set=] |A| with a [=list=] |B|, [=list/for each=]
 |item| of |B|, [=set/append=] |item| to |A|.
 
-<p>To <dfn export for=set>prepend</dfn> to an <a>ordered set</a>: if the set
-<a for=list>contains</a> the given <a for=set>item</a>, then do nothing; otherwise, perform the
-normal <a>list</a> <a for=list>prepend</a> operation.
+<p>To <dfn export for=set lean-name="setPrepend" lean-params="{α : Type} [BEq α] (set : OrderedSet α) (item : α)">prepend</dfn> an <a for=set>item</a> <var>item</var> to an <a>ordered set</a> <var>set</var>:
 
-<p>To <dfn export for=set lt=replace|replacing>replace</dfn> within an <a>ordered set</a>
-<var>set</var>, given <var>item</var> and <var>replacement</var>: if <var>set</var>
-<a for=set>contains</a> <var>item</var> or <var>replacement</var>, then replace the first instance
-of either with <var>replacement</var> and <a for=set>remove</a> all other instances.
+<ol>
+ <li><p>If <var>set</var> <a for=list>contains</a> <var>item</var>, then return <var>set</var>.
+ <li><p><a for=list>Prepend</a> <var>item</var> to <var>set</var>.
+ <li><p>Return <var>set</var>.
+</ol>
+
+<div algorithm>
+<p>To <dfn export for=set lt=replace|replacing lean-name="setReplace" lean-params="{α : Type} [BEq α] (set : OrderedSet α) (item : α) (replacement : α)" lean-ret="OrderedSet α">replace</dfn> within an <a>ordered set</a>
+<var>set</var>, given <var>item</var> and <var>replacement</var> (replacing the first instance of
+either <var>item</var> or <var>replacement</var> with <var>replacement</var> and removing all other
+instances):
+
+<ol>
+ <li><p>Let <var>result</var> be an empty <a>ordered set</a>.
+
+ <li><p>Let <var>replaced</var> be false.
+
+ <li>
+  <p><a for=list>For each</a> <var>entry</var> of <var>set</var>:
+
+  <ol>
+   <li>
+    <p>If <var>entry</var> is <var>item</var> or <var>entry</var> is <var>replacement</var>:
+
+    <ol>
+     <li>
+      <p>If <var>replaced</var> is false:
+
+      <ol>
+       <li><p><a for=list>Append</a> <var>replacement</var> to <var>result</var>.
+
+       <li><p>Set <var>replaced</var> to true.
+      </ol>
+     </li>
+    </ol>
+   </li>
+
+   <li><p>Otherwise, <a for=list>append</a> <var>entry</var> to <var>result</var>.
+  </ol>
+ </li>
+
+ <li><p>Return <var>result</var>.
+</ol>
+</div>
 
 <p class=example id=example-set-replace><a for="set">Replacing</a> "a" with "c" within the
 <a>ordered set</a> « "a", "b", "c" » gives « "c", "b" ». Within « "c", "b", "a" » it gives
 « "c", "b" » as well.
 
-<p>An <a>ordered set</a> |set| is a <dfn export for=set>subset</dfn> of another <a>ordered set</a>
-|superset| (and conversely, |superset| is a <dfn export for=set>superset</dfn> of |set|) if,
+<p>An <a>ordered set</a> |set| is a <dfn export for=set lean-name="isSetSubset" lean-params="{α : Type} [BEq α] (set : OrderedSet α) (superset : OrderedSet α)">subset</dfn> of another <a>ordered set</a>
+|superset| (and conversely, |superset| is a <dfn export for=set lean-name="isSetSuperset">superset</dfn> of |set|) if,
 <a for=list>for each</a> |item| of |set|, |superset| <a for=set>contains</a> |item|.
 
 <p class=note>This implies that an <a>ordered set</a> is both a <a for=set>subset</a> and a
 <a for=set>superset</a> of itself.
 
 <p>A [=/set=] |A| is
-<dfn export for=set lt="unordered equal|equal" oldids=set-equal>unordered equal</dfn> to a
+<dfn export for=set lt="unordered equal|equal" oldids=set-equal lean-name="isSetUnorderedEqual" lean-params="{α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α)">unordered equal</dfn> to a
 [=/set=] |B| if |A| is a [=subset=] of |B| and |A| is a [=superset=] of |B|.
 
 <p class=example id=example-set-unordered-equal>The <a>ordered sets</a> « 1, 2 » and « 2, 1 » are
 <a for=set>unordered equal</a>, but they are not <a for=/>equal</a>, as the <a>equality</a> of
 <a>lists</a> takes the order of their <a for=list>items</a> into account.
 
-<p>The <dfn export for=set>intersection</dfn> of <a>ordered sets</a> |A| and |B|, is the result
+<p>The <dfn export for=set lean-name="setIntersection" lean-params="{α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α)">intersection</dfn> of <a>ordered sets</a> |A| and |B|, is the result
 of creating a new <a>ordered set</a> |set| and, <a for=list>for each</a> |item| of |A|, if |B|
 <a for=set>contains</a> |item|, <a for=set>appending</a> |item| to |set|.
 
-<p>The <dfn export for=set>union</dfn> of <a>ordered sets</a> |A| and |B|, is the result of
+<p>The <dfn export for=set lean-name="setUnion" lean-params="{α : Type} [BEq α] [Inhabited α] (A : OrderedSet α) (B : OrderedSet α)">union</dfn> of <a>ordered sets</a> |A| and |B|, is the result of
 <a for=list>cloning</a> |A| as |set| and, <a for=list>for each</a> |item| of |B|,
 <a for=set>appending</a> |item| to |set|.
 
-<p>The <dfn export for=set>difference</dfn> of <a>ordered sets</a> |A| and |B|, is the result
+<p>The <dfn export for=set lean-name="setDifference" lean-params="{α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α)">difference</dfn> of <a>ordered sets</a> |A| and |B|, is the result
 of creating a new <a>ordered set</a> |set| and, <a for=list>for each</a> |item| of |A|, if |B|
 [=set/contains|does not contain=] |item|, <a for=set>appending</a> |item| to |set|.
 
 <hr>
 
-<p><dfn export lt="the range|the inclusive range">The range</dfn> <var>n</var> to <var>m</var>,
+<p><dfn export lt="the range|the inclusive range" lean-kind="algorithm" lean-manual="Infra.rangeInclusive">The range</dfn> <var>n</var> to <var>m</var>,
 inclusive, creates a new <a>ordered set</a> containing all of the integers from <var>n</var> up to
 and including <var>m</var> in consecutively increasing order, as long as <var>m</var> is greater
 than or equal to <var>n</var>.
 
-<p><dfn export lt="the exclusive range">The range</dfn> <var>n</var> to <var>m</var>, exclusive,
+<p><dfn export lt="the exclusive range" lean-kind="algorithm" lean-manual="Infra.rangeExclusive">The range</dfn> <var>n</var> to <var>m</var>, exclusive,
 creates a new <a>ordered set</a> containing all of the integers from <var>n</var> up to and including
 <var>m</var> &minus; 1 in consecutively increasing order, as long as <var>m</var> is greater than
 <var>n</var>. If <var>m</var> equals <var>n</var>, then it creates an empty <a>ordered set</a>.
@@ -1950,10 +2016,10 @@ creates a new <a>ordered set</a> containing all of the integers from <var>n</var
 
 <h3 id=maps>Maps</h3>
 
-<p>An <dfn export lt="ordered map|map">ordered map</dfn>, or sometimes just "map", is a
+<p>An <dfn export lt="ordered map|map" lean-kind="type" lean-manual="Infra.OrderedMap">ordered map</dfn>, or sometimes just "map", is a
 specification type consisting of a finite ordered sequence of <a for=/>tuples</a>, each consisting
-of a <dfn for=map export>key</dfn> and a <dfn for=map export>value</dfn>, with no two keys being
-<a for=/>equal</a>. Each such tuple is called an <dfn for=map export>entry</dfn>.
+of a <dfn for=map export lean-ignore>key</dfn> and a <dfn for=map export lean-ignore>value</dfn>, with no two keys being
+<a for=/>equal</a>. Each such tuple is called an <dfn for=map export lean-ignore>entry</dfn>.
 
 <p class=note>As with <a>ordered sets</a>, by default we assume that maps need to be ordered for
 interoperability among implementations.
@@ -1974,7 +2040,7 @@ the <a for=map>value</a> of the <a for=map>entry</a> of |b| at the same position
 
 <hr>
 
-<p>To <dfn export for=map lt="get|get the value">get the value of an entry</dfn> in an
+<p>To <dfn export for=map lt="get|get the value" lean-name="mapGet" lean-params="{κ ν : Type} [BEq κ] (map : OrderedMap κ ν) (key : κ) (default : Option ν := none)" lean-ret="Option ν">get the value of an entry</dfn> in an
 <a>ordered map</a> <var>map</var> given a <a for=map>key</a> <var>key</var> and an optional
 <var>default</var>:
 
@@ -1982,13 +2048,13 @@ the <a for=map>value</a> of the <a for=map>entry</a> of |b| at the same position
  <li><p>If <var>map</var> does not <a for=map>contain</a> <var>key</var> and <var>default</var>
  is given, then return <var>default</var>.
 
- <li><p><a>Assert</a>: <var>map</var> <a for=map>contains</a> <var>key</var>.
+ <li lean-ignore><p><a>Assert</a>: <var>map</var> <a for=map>contains</a> <var>key</var>.
 
  <li><p>Return the <a for=map>value</a> of the <a for=map>entry</a> in <var>map</var> whose
  <a for=map>key</a> <a for=/>equals</a> <var>key</var>.
 </ol>
 
-<p>We can also denote <a for=map lt=get>getting the value of an entry</a> using an indexing syntax,
+<p lean-ignore>We can also denote <a for=map lt=get>getting the value of an entry</a> using an indexing syntax,
 by providing a <a for=map>key</a> inside square brackets directly following a <a for=/>map</a>.
 A default can be given by adding the phrase <dfn export for=map>with default</dfn> followed by the
 default value.
@@ -2002,46 +2068,46 @@ default value.
 namely "<code>x</code>". |example|["<code>c</code>"] would hit an assert.
 |example|["<code>c</code>"] <a>with default</a> "<code>z</code>" is "<code>z</code>".
 
-<p>To <dfn export for=map lt="set|set the value">set the value of an entry</dfn> in an
+<p>To <dfn export for=map lt="set|set the value" lean-kind="algorithm" lean-manual="Infra.mapSet">set the value of an entry</dfn> in an
 <a>ordered map</a> to a given <a for=map>value</a> is to update the value of any existing
 <a for=map>entry</a> if the map <a for=map>contains</a> an entry with the given <a for=map>key</a>,
 or if none such exists, to add a new entry with the given key/value to the end of the map. We can
 also denote this by saying, for an <a>ordered map</a> |map|, key |key|, and value |value|,
 "<a for=map>set</a> |map|[|key|] to |value|".
 
-<p>To <dfn export for=map lt=remove>remove an entry</dfn> from an <a>ordered map</a> is to remove
+<p>To <dfn export for=map lt=remove lean-kind="algorithm" lean-manual="Infra.mapRemoveWhere">remove an entry</dfn> from an <a>ordered map</a> is to remove
 all <a for=map>entries</a> from the map that match a given condition, or do nothing if none do. If
 the condition is having a certain <a for=map>key</a>, then we can also denote this by saying, for
 an <a>ordered map</a> |map| and key |key|, "<a for=map>remove</a> |map|[|key|]".
 
-<p>To <dfn export for=map>clear</dfn> an <a>ordered map</a> is to remove all <a for=map>entries</a>
+<p>To <dfn export for=map lean-kind="algorithm" lean-manual="Infra.mapClear">clear</dfn> an <a>ordered map</a> is to remove all <a for=map>entries</a>
 from the map.
 
-<p>An <a>ordered map</a> <dfn export for=map lt=exist|contain id=map-exists>contains an
+<p>An <a>ordered map</a> <dfn export for=map lt=exist|contain id=map-exists lean-kind="algorithm" lean-manual="Infra.mapExists">contains an
 <a for=map>entry</a> with a given key</dfn> if there exists an entry whose <a for=map>key</a>
 <a for=/>equals</a> that key. We can also denote this by saying that, for an <a>ordered map</a>
 |map| and key |key|, "|map|[|key|] <a for=map>exists</a>".
 
-<p>To <dfn export for=map lt="getting the keys|get the keys|keys">get the keys</dfn> of an
+<p>To <dfn export for=map lt="getting the keys|get the keys|keys" lean-kind="algorithm" lean-manual="Infra.mapKeys">get the keys</dfn> of an
 <a>ordered map</a>, return a new <a>ordered set</a> whose <a for=set>items</a> are each of the
 <a for=map>keys</a> in the map's <a for=map>entries</a>.
 
-<p>To <dfn export for=map lt="getting the values|get the values|values">get the values</dfn> of an
+<p>To <dfn export for=map lt="getting the values|get the values|values" lean-kind="algorithm" lean-manual="Infra.mapValues">get the values</dfn> of an
 <a>ordered map</a>, return a new <a>list</a> whose <a for=list>items</a> are each of the
 <a for=map>values</a> in the map's <a for=map>entries</a>.
 
-<p>An <a>ordered map</a>'s <dfn export for=map>size</dfn> is the <a for=set>size</a> of the result
+<p>An <a>ordered map</a>'s <dfn export for=map lean-name="mapSize" lean-params="{κ ν : Type} (map : OrderedMap κ ν)" lean-ret="Nat">size</dfn> is the <a for=set>size</a> of the result
 of running <a for=map>get the keys</a> on the map.
 
-<p>An <a>ordered map</a> <dfn export for=map lt="is empty|is not empty">is empty</dfn> if its
+<p>An <a>ordered map</a> <dfn export for=map lt="is empty|is not empty" lean-name="mapIsEmpty" lean-params="{κ ν : Type} (map : OrderedMap κ ν)">is empty</dfn> if its
 <a for=map>size</a> is zero.
 
-<p>To <dfn export for=map lt="iterate|for each">iterate</dfn> over an <a>ordered map</a>, performing
+<p lean-ignore>To <dfn export for=map lt="iterate|for each">iterate</dfn> over an <a>ordered map</a>, performing
 a set of steps on each <a for=map>entry</a> in order, use phrasing of the form
 "<a for=map>For each</a> |key| → |value| of |map|", and then operate on |key| and |value| in the
 subsequent prose.
 
-<p>To <dfn export for=map>clone</dfn> an <a>ordered map</a> |map| is to create a new
+<p>To <dfn export for=map lean-name="mapClone" lean-params="{κ ν : Type} [BEq κ] (map : OrderedMap κ ν)">clone</dfn> an <a>ordered map</a> |map| is to create a new
 <a>ordered map</a> |clone|, and, <a for=map>for each</a> |key| → |value| of |map|,
 <a for=map>set</a> |clone|[|key|] to |value|.
 
@@ -2056,14 +2122,14 @@ new <a>ordered map</a> |clone|, so that <a for=map>setting</a> |clone|["<code>a<
 the corresponding <a for=map>value</a> in both |clone| and |original|, as they both point to the
 same <a>list</a>.
 
-<p>To <dfn export for=map lt="sort in ascending order|sorting in ascending order|sort|sorting">sort in ascending order</dfn>
+<p>To <dfn export for=map lt="sort in ascending order|sorting in ascending order|sort|sorting" lean-kind="algorithm" lean-manual="Infra.mapSortAscending">sort in ascending order</dfn>
 a <a>map</a> |map|, with a less than algorithm |lessThanAlgo|, is to create a new <a>map</a>
 |sorted|, containing the same <a for=map>entries</a> as |map| but sorted so that according to
 |lessThanAlgo|, each entry is less than the one following it, if any. For entries that sort the same
 (i.e., for which |lessThanAlgo| returns false for both comparisons), their relative order in
 |sorted| must be the same as it was in |map|.
 
-<p>To <dfn export for=map lt="sort in descending order|sorting in descending order">sort in descending order</dfn>
+<p>To <dfn export for=map lt="sort in descending order|sorting in descending order" lean-kind="algorithm" lean-manual="Infra.mapSortDescending">sort in descending order</dfn>
 a <a>map</a> |map|, with a less than algorithm |lessThanAlgo|, is to create a new <a>map</a>
 |sorted|, containing the same <a for=map>entries</a> as |map| but sorted so that according to
 |lessThanAlgo|, each entry is less than the one preceding it, if any. For entries that sort the same
@@ -2073,9 +2139,9 @@ a <a>map</a> |map|, with a less than algorithm |lessThanAlgo|, is to create a ne
 
 <h3 id=structs>Structs</h3>
 
-<p>A <dfn export>struct</dfn> is a specification type consisting of a finite set of
-<dfn export for=struct,tuple lt=item>items</dfn>, each of which has a unique and immutable
-<dfn export for=struct,tuple>name</dfn>. An <a for=struct>item</a> holds a value of a defined type.
+<p>A <dfn export lean-kind="type" lean-manual="Type">struct</dfn> is a specification type consisting of a finite set of
+<dfn export for=struct,tuple lt=item lean-ignore>items</dfn>, each of which has a unique and immutable
+<dfn export for=struct,tuple lean-ignore>name</dfn>. An <a for=struct>item</a> holds a value of a defined type.
 
 <div class=example id=example-struct>
  <p>An <dfn ignore>email</dfn> is an example <a>struct</a> consisting of a
@@ -2094,7 +2160,7 @@ a <a>map</a> |map|, with a less than algorithm |lessThanAlgo|, is to create a ne
 <a for=/>equals</a> itself: its <a>equality</a> returns true if the two structs are
 <a for=/>identical to</a> each other; otherwise false.
 
-<p>The <dfn export for=struct>itemwise equality</dfn>, given <a>structs</a> |a| and |b|, returns
+<p lean-ignore>The <dfn export for=struct>itemwise equality</dfn>, given <a>structs</a> |a| and |b|, returns
 true if each <a for=struct>item</a> of |a| <a for=/>equals</a> the <a for=struct>item</a> of |b|
 with the same <a for=struct>name</a>; otherwise false. A <a>struct</a>'s definition can specify that
 its <a>equality</a> is <a for=struct>itemwise equality</a>.
@@ -2130,7 +2196,7 @@ its definition needs to specify its <a>equality</a>, e.g., as <a for=struct>item
 
 <h4 id=tuples>Tuples</h4>
 
-<p>A <dfn export>tuple</dfn> is a <a>struct</a> whose <a for=struct>items</a> are ordered. For
+<p>A <dfn export lean-kind="type" lean-manual="Prod">tuple</dfn> is a <a>struct</a> whose <a for=struct>items</a> are ordered. For
 notational convenience, a literal syntax can be used to express <a>tuples</a>, by surrounding the
 tuple with parentheses and separating its <a for=tuple>items</a> with U+002C (,). To use this
 notation, the <a for=tuple>names</a> need to be clear from context. This can be done by preceding
@@ -2473,15 +2539,15 @@ certain inputs.
 </ol>
 
 
-<h2 id=namespaces>Namespaces</h2>
+<h2 id=namespaces lean>Namespaces</h2>
 
 <p>The <dfn export>HTML namespace</dfn> is "<code>http://www.w3.org/1999/xhtml</code>".
 
-<p>The <dfn export>MathML namespace</dfn> is "<code>http://www.w3.org/1998/Math/MathML</code>".
+<p>The <dfn export lean-name="mathmlNamespace">MathML namespace</dfn> is "<code>http://www.w3.org/1998/Math/MathML</code>".
 
 <p>The <dfn export>SVG namespace</dfn> is "<code>http://www.w3.org/2000/svg</code>".
 
-<p>The <dfn export>XLink namespace</dfn> is "<code>http://www.w3.org/1999/xlink</code>".
+<p>The <dfn export lean-name="xlinkNamespace">XLink namespace</dfn> is "<code>http://www.w3.org/1999/xlink</code>".
 
 <p>The <dfn export>XML namespace</dfn> is "<code>http://www.w3.org/XML/1998/namespace</code>".
 

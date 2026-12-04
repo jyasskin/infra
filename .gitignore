@@ -1,3 +1,4 @@
 /infra.spec.whatwg.org/
 /deploy.sh
 /infra.html
+/lean/.lake/
