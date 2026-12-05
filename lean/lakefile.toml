@@ -4,7 +4,9 @@ defaultTargets = ["Infra", "VerifyAxioms", "InfraTests", "infra_tests"]
 
 [[require]]
 name = "Bikeshed2Lean"
-path = "../../bikeshed2lean/lean"
+git = "https://github.com/jyasskin/bikeshed2lean"
+rev = "bikeshed2lean"
+subDir = "lean"
 
 [[lean_lib]]
 name = "Infra"
