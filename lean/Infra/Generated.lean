@@ -1,10 +1,14 @@
-import Bikeshed2Lean
-import Infra.Manual
+module
+
+public import Bikeshed2Lean
+public import Infra.Prelude
 
 /-!
 AUTO-GENERATED FILE — DO NOT EDIT DIRECTLY.
 Compiled mechanically by `bikeshed2lean.py` from `infra.bs`.
 -/
+
+@[expose] public section
 
 namespace Infra
 
@@ -726,3 +730,5 @@ def xmlnsNamespace : String :=
   "http://www.w3.org/2000/xmlns/"
 
 end Infra
+
+end

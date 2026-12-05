@@ -8,7 +8,7 @@
   "namespace": "Infra",
   "imports": [
     "Bikeshed2Lean",
-    "Infra.Manual"
+    "Infra.Prelude"
   ],
   "symbols": {
     "is": {

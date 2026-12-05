@@ -1,9 +1,11 @@
-import Bikeshed2Lean
+module
+
+public import Bikeshed2Lean
 
 /-!
 # WHATWG Infra Primitive Types & Core Container Operations
 
-Manual primitive bindings for the WHATWG Infra Standard (`infra.bs`).
+Prelude primitive bindings for the WHATWG Infra Standard (`infra.bs`).
 Contains ONLY Lean-native primitive type bindings, the `CodePoint` and `JSString`
 representations (with `Bikeshed2Lean.CharLike` / `Bikeshed2Lean.StringLike` instances),
 equality primitives, and axiomatic primitive container operations.
@@ -13,6 +15,8 @@ from `infra.bs` into `Infra.Generated`.
 -/
 
 namespace Infra
+
+@[expose] public section
 
 /-! ## Equality Primitives (`#identity-and-equality`) -/
 
@@ -122,7 +126,7 @@ def CodePoint.toUTF16Units (cp : CodePoint) : List CodeUnit :=
     let off := n - 0x10000
     [UInt16.ofNat (0xD800 + off / 0x400), UInt16.ofNat (0xDC00 + off % 0x400)]
 
-private def codePointToHexString (n : Nat) : String :=
+protected def codePointToHexString (n : Nat) : String :=
   let d := Bikeshed2Lean.upperHexDigitChar
   if n < 0x10000 then
     String.ofList [d ((n / 0x1000) % 16), d ((n / 0x100) % 16), d ((n / 0x10) % 16), d (n % 16)]
@@ -132,7 +136,7 @@ private def codePointToHexString (n : Nat) : String :=
     String.ofList [d ((n / 0x100000) % 16), d ((n / 0x10000) % 16), d ((n / 0x1000) % 16), d ((n / 0x100) % 16), d ((n / 0x10) % 16), d (n % 16)]
 
 instance : Repr CodePoint where
-  reprPrec cp _ := Std.Format.text ("U+" ++ codePointToHexString cp.toNat)
+  reprPrec cp _ := Std.Format.text ("U+" ++ Infra.codePointToHexString cp.toNat)
 
 instance : Coe Char CodePoint := ⟨CodePoint.ofChar⟩
 
@@ -158,7 +162,7 @@ def codePointValue {C : Type} [Bikeshed2Lean.CharLike C] (c : C) : Nat :=
     Named `JSString` so it never shadows Lean's `_root_.String` (which models scalar value strings). -/
 abbrev JSString := List CodeUnit
 
-private def JSString.toCodePointsAux : Option CodeUnit → JSString → List CodePoint
+protected def JSString.toCodePointsAux : Option CodeUnit → JSString → List CodePoint
   | none, [] => []
   | some hi, [] =>
       [⟨⟨hi.toNat, by have := hi.toNat_lt; omega⟩⟩]
@@ -390,5 +394,7 @@ def mapSortAscending {κ ν : Type} (m : OrderedMap κ ν)
 def mapSortDescending {κ ν : Type} (m : OrderedMap κ ν)
     (lessThan : (κ × ν) → (κ × ν) → Bool) : OrderedMap κ ν :=
   listSortDescending m lessThan
+
+end
 
 end Infra

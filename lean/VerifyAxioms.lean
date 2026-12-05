@@ -1,12 +1,13 @@
 import Infra
 
 /-!
-Axiom audit for the compiled WHATWG Infra Standard (`Infra.Manual` + `Infra.Generated`).
+Axiom audit for the compiled WHATWG Infra Standard (`Infra.Prelude` + `Infra.Generated`
++ `Infra.Spec` + `Infra.Solution`).
 Every compiled definition and theorem must depend only on standard Lean 4 axioms
 (`propext`, `Classical.choice`, `Quot.sound`, or none at all).
 -/
 
--- Manual primitive text types & conversions (ADR 0006)
+-- Prelude primitive text types & conversions (ADR 0006)
 #print axioms Infra.CodePoint.ofNat?
 #print axioms Infra.CodePoint.ofNat
 #print axioms Infra.CodePoint.ofChar
@@ -119,7 +120,7 @@ Every compiled definition and theorem must depend only on standard Lean 4 axioms
 #print axioms Infra.xmlNamespace
 #print axioms Infra.xmlnsNamespace
 
--- Generated refinement structures & post-Generated `Infra.Refinements`
+-- Generated refinement structures & post-Generated `Infra.Spec` / `Infra.Solution`
 #print axioms Infra.ASCIIString.ext
 #print axioms Infra.ASCIIString.of?
 #print axioms Infra.ASCIIString.toList
