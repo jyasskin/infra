@@ -216,11 +216,11 @@ def isomorphicDecode (input : ByteSequence) : IsomorphicString :=
 def isScalarValueString (s : JSString) : Bool :=
   (StringLike.toChars s).all (fun c => isScalarValue c)
 
-/-- Compiled from `infra.bs`:L1110 (`#javascript-string-convert`). -/
+/-- Compiled from `infra.bs`:L1112 (`#javascript-string-convert`). -/
 def convertToScalarValueString (s : JSString) : String :=
   String.ofList ((StringLike.toChars s).map (fun c => if isSurrogate c then Char.ofNat 0xFFFD else Char.ofNat (CharLike.toNat c)))
 
-/-- Compiled from `infra.bs`:L1144 (`#code-unit-prefix`). -/
+/-- Compiled from `infra.bs`:L1146 (`#code-unit-prefix`). -/
 def isCodeUnitPrefix (potentialPrefix : JSString) (input : JSString) : Bool :=
   let i := 0
   let rec whileLoop_1 (i_l : Nat) : Bool :=
@@ -241,11 +241,11 @@ def isCodeUnitPrefix (potentialPrefix : JSString) (input : JSString) : Bool :=
   decreasing_by all_goals (try simp_all; try omega)
   whileLoop_1 i
 
-/-- Compiled from `infra.bs`:L1177 (`#string-starts-with`). -/
+/-- Compiled from `infra.bs`:L1179 (`#string-starts-with`). -/
 def stringStartsWith (input : JSString) (potentialPrefix : JSString) : Bool :=
   isCodeUnitPrefix potentialPrefix input
 
-/-- Compiled from `infra.bs`:L1185 (`#code-unit-suffix`). -/
+/-- Compiled from `infra.bs`:L1187 (`#code-unit-suffix`). -/
 def isCodeUnitSuffix (potentialSuffix : JSString) (input : JSString) : Bool :=
   let i := 1
   let rec whileLoop_1 (i_l : Nat) : Bool :=
@@ -268,11 +268,11 @@ def isCodeUnitSuffix (potentialSuffix : JSString) (input : JSString) : Bool :=
   decreasing_by all_goals (try simp_all; try omega)
   whileLoop_1 i
 
-/-- Compiled from `infra.bs`:L1222 (`#string-ends-with`). -/
+/-- Compiled from `infra.bs`:L1224 (`#string-ends-with`). -/
 def stringEndsWith (input : JSString) (potentialSuffix : JSString) : Bool :=
   isCodeUnitSuffix potentialSuffix input
 
-/-- Compiled from `infra.bs`:L1232 (`#code-unit-less-than`). -/
+/-- Compiled from `infra.bs`:L1234 (`#code-unit-less-than`). -/
 def isCodeUnitLessThan (a : JSString) (b : JSString) : Bool :=
   if isCodeUnitPrefix b a then
     false
@@ -286,7 +286,7 @@ def isCodeUnitLessThan (a : JSString) (b : JSString) : Bool :=
       else
         false
 
-/-- Compiled from `infra.bs`:L1263 (`#code-unit-substring`). -/
+/-- Compiled from `infra.bs`:L1265 (`#code-unit-substring`). -/
 def codeUnitSubstring (start : Nat) (length : Nat) (string : JSString) : JSString :=
   let result : JSString := []
   let forRes_3 := Bikeshed2Lean.forEachLoop ((Infra.rangeExclusive start (start + length))) (fun i result_1 =>
@@ -298,15 +298,15 @@ def codeUnitSubstring (start : Nat) (length : Nat) (string : JSString) : JSStrin
   | .ok result_4 =>
     result_4
 
-/-- Compiled from `infra.bs`:L1281 (`#code-unit-substring-by-positions`). -/
+/-- Compiled from `infra.bs`:L1283 (`#code-unit-substring-by-positions`). -/
 def codeUnitSubstringByPositions (start : Nat) (end_ : Nat) (string : JSString) : JSString :=
   (codeUnitSubstring start (end_ - start) string)
 
-/-- Compiled from `infra.bs`:L1286 (`#code-unit-substring-to-the-end-of-the-string`). -/
+/-- Compiled from `infra.bs`:L1288 (`#code-unit-substring-to-the-end-of-the-string`). -/
 def codeUnitSubstringToEnd (start : Nat) (string : JSString) : JSString :=
   (codeUnitSubstringByPositions start (Infra.stringLength string) string)
 
-/-- Compiled from `infra.bs`:L1301 (`#code-point-substring`). -/
+/-- Compiled from `infra.bs`:L1303 (`#code-point-substring`). -/
 def codePointSubstring {S : Type} {C : Type} [StringLike S C] [CharLike C] (string : S) (start : Nat) (length : Nat) : S :=
   let result : S := StringLike.empty
   let forRes_3 := Bikeshed2Lean.forEachLoop ((Infra.rangeExclusive start (start + length))) (fun i result_1 =>
@@ -318,61 +318,61 @@ def codePointSubstring {S : Type} {C : Type} [StringLike S C] [CharLike C] (stri
   | .ok result_4 =>
     result_4
 
-/-- Compiled from `infra.bs`:L1319 (`#code-point-substring-by-positions`). -/
+/-- Compiled from `infra.bs`:L1321 (`#code-point-substring-by-positions`). -/
 def codePointSubstringByPositions {S : Type} {C : Type} [StringLike S C] [CharLike C] (start : Nat) (end_ : Nat) (string : S) : S :=
   (codePointSubstring string start (end_ - start))
 
-/-- Compiled from `infra.bs`:L1324 (`#code-point-substring-to-the-end-of-the-string`). -/
+/-- Compiled from `infra.bs`:L1326 (`#code-point-substring-to-the-end-of-the-string`). -/
 def codePointSubstringToEnd {S : Type} {C : Type} [StringLike S C] [CharLike C] (start : Nat) (string : S) : S :=
   (codePointSubstringByPositions start (Infra.stringCodePointLength string) string)
 
-/-- Compiled from `infra.bs`:L1343 (`#isomorphic-encode`). -/
+/-- Compiled from `infra.bs`:L1345 (`#isomorphic-encode`). -/
 def isomorphicEncode (input : IsomorphicString) : ByteSequence :=
   input.val.toList.map (fun c => UInt8.ofNat c.toNat)
 
 def asciiLowerChar {C : Type} [CharLike C] (c : C) : C :=
   if isASCIIUpperAlpha c then CharLike.ofNat (CharLike.toNat c + 32) else c
 
-/-- Compiled from `infra.bs`:L1351 (`#ascii-lowercase`). -/
+/-- Compiled from `infra.bs`:L1357 (`#ascii-lowercase`). -/
 def asciiLowercase {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars ((StringLike.toChars s).map asciiLowerChar)
 
 def asciiUpperChar {C : Type} [CharLike C] (c : C) : C :=
   if isASCIILowerAlpha c then CharLike.ofNat (CharLike.toNat c - 32) else c
 
-/-- Compiled from `infra.bs`:L1354 (`#ascii-uppercase`). -/
+/-- Compiled from `infra.bs`:L1360 (`#ascii-uppercase`). -/
 def asciiUppercase {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars ((StringLike.toChars s).map asciiUpperChar)
 
-/-- Compiled from `infra.bs`:L1357 (`#ascii-case-insensitive`). -/
+/-- Compiled from `infra.bs`:L1365 (`#ascii-case-insensitive`). -/
 def isASCIICaseInsensitive {S : Type} {C : Type} [StringLike S C] [CharLike C] (A : S) (B : S) : Bool :=
   ((asciiLowercase A) == (asciiLowercase B))
 
-/-- Compiled from `infra.bs`:L1362 (`#ascii-encode`). -/
+/-- Compiled from `infra.bs`:L1370 (`#ascii-encode`). -/
 def asciiEncode (input : ASCIIString) : ByteSequence :=
   (isomorphicEncode (⟨(input).val, by have _h_ref := (input).valid; simp only [isASCIIString, isIsomorphicString, isASCIICodePoint, Bikeshed2Lean.StringLike.toChars_string, Bikeshed2Lean.CharLike.toNat_char, List.all_eq_true, Bool.and_eq_true, decide_eq_true_eq] at _h_ref ⊢; intro _c _hc; have := _h_ref _c _hc; omega⟩ : IsomorphicString))
 
-/-- Compiled from `infra.bs`:L1370 (`#ascii-decode`). -/
+/-- Compiled from `infra.bs`:L1378 (`#ascii-decode`). -/
 def asciiDecode (input : ByteSequence) (h_assert_1 : input.all isASCIIByte = true) : ASCIIString :=
   ⟨((isomorphicDecode input)).val, by simp only [isomorphicDecode, isASCIIByte, isASCIIString, isASCIICodePoint, Bikeshed2Lean.StringLike.toChars_string, Bikeshed2Lean.CharLike.toNat_char, String.toList_ofList, List.all_eq_true, List.mem_map, Bikeshed2Lean.uint8_le_iff_toNat, Bool.and_eq_true, decide_eq_true_eq] at h_assert_1 ⊢; rintro _ ⟨_b, _hb, rfl⟩; rw [Bikeshed2Lean.char_ofNat_uint8_toNat]; have _h := h_assert_1 _b _hb; simp at _h; omega⟩
 
-/-- Compiled from `infra.bs`:L1384 (`#strip-newlines`). -/
+/-- Compiled from `infra.bs`:L1395 (`#strip-newlines`). -/
 def stripNewlines {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars ((StringLike.toChars s).filter (fun c => !(CharLike.toNat c == 0x000A || CharLike.toNat c == 0x000D)))
 
-/-- Compiled from `infra.bs`:L1387 (`#normalize-newlines`). -/
+/-- Compiled from `infra.bs`:L1398 (`#normalize-newlines`). -/
 def normalizeNewlines {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars ((Bikeshed2Lean.replacePair (CharLike.ofChar '\r') (CharLike.ofChar '\n') (CharLike.ofChar '\n') (StringLike.toChars s)).map (fun c => if CharLike.toNat c == 0x000D then (CharLike.ofChar '\n') else c))
 
-/-- Compiled from `infra.bs`:L1391 (`#strip-leading-and-trailing-ascii-whitespace`). -/
+/-- Compiled from `infra.bs`:L1402 (`#strip-leading-and-trailing-ascii-whitespace`). -/
 def stripLeadingAndTrailingASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars (Bikeshed2Lean.trimList isASCIIWhitespace (StringLike.toChars s))
 
-/-- Compiled from `infra.bs`:L1394 (`#strip-and-collapse-ascii-whitespace`). -/
+/-- Compiled from `infra.bs`:L1405 (`#strip-and-collapse-ascii-whitespace`). -/
 def stripAndCollapseASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (s : S) : S :=
   StringLike.ofChars (Bikeshed2Lean.trimList isASCIIWhitespace (Bikeshed2Lean.collapseRuns isASCIIWhitespace (CharLike.ofChar ' ') (StringLike.toChars s)))
 
-/-- Compiled from `infra.bs`:L1401 (`#collect-a-sequence-of-code-points`). -/
+/-- Compiled from `infra.bs`:L1414 (`#collect-a-sequence-of-code-points`). -/
 def collectCodePoints {S : Type} {C : Type} [StringLike S C] (condition : C → Bool) (input : S) (position : Nat) : S × Nat :=
   let _cw := Bikeshed2Lean.collectWhile (condition) (StringLike.toChars input) position
   (StringLike.ofChars _cw.1, _cw.2)
@@ -380,7 +380,7 @@ def collectCodePoints {S : Type} {C : Type} [StringLike S C] (condition : C → 
 @[simp] theorem collectCodePoints_snd {S : Type} {C : Type} [StringLike S C] (condition : C → Bool) (input : S) (position : Nat) :
     (collectCodePoints condition input position).2 = (Bikeshed2Lean.collectWhile (condition) (StringLike.toChars input) position).2 := rfl
 
-/-- Compiled from `infra.bs`:L1430 (`#skip-ascii-whitespace`). -/
+/-- Compiled from `infra.bs`:L1443 (`#skip-ascii-whitespace`). -/
 def skipASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S) (position : Nat) : Nat :=
   let position_1 := (collectCodePoints (isASCIIWhitespace) input position).2
   position_1
@@ -388,7 +388,7 @@ def skipASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (inp
 @[simp] theorem skipASCIIWhitespace_eq {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S) (position : Nat) :
     skipASCIIWhitespace input position = (Bikeshed2Lean.collectWhile (isASCIIWhitespace) (StringLike.toChars input) position).2 := rfl
 
-/-- Compiled from `infra.bs`:L1437 (`#strictly-split`). -/
+/-- Compiled from `infra.bs`:L1450 (`#strictly-split`). -/
 def strictlySplit {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S) (delimiter : C) : List S :=
   let position := 0
   let tokens := []
@@ -413,7 +413,7 @@ def strictlySplit {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S
   | .ok (_, tokens_12) =>
     tokens_12
 
-/-- Compiled from `infra.bs`:L1478 (`#split-on-ascii-whitespace`). -/
+/-- Compiled from `infra.bs`:L1493 (`#split-on-ascii-whitespace`). -/
 def splitOnASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S) : List S :=
   let position := 0
   let tokens := []
@@ -439,7 +439,7 @@ def splitOnASCIIWhitespace {S : Type} {C : Type} [StringLike S C] [CharLike C] (
   | .ok (_, tokens_12) =>
     tokens_12
 
-/-- Compiled from `infra.bs`:L1509 (`#split-on-commas`). -/
+/-- Compiled from `infra.bs`:L1524 (`#split-on-commas`). -/
 def splitOnCommas {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S) : List S :=
   let position := 0
   let tokens := []
@@ -466,7 +466,7 @@ def splitOnCommas {S : Type} {C : Type} [StringLike S C] [CharLike C] (input : S
   | .ok (_, tokens_10) =>
     tokens_10
 
-/-- Compiled from `infra.bs`:L1553 (`#string-concatenate`). -/
+/-- Compiled from `infra.bs`:L1568 (`#string-concatenate`). -/
 def stringConcatenate {S : Type} {C : Type} [StringLike S C] (list : List S) (separator : Option S := none) : S :=
   if (list.isEmpty) then
     StringLike.empty
@@ -477,7 +477,7 @@ def stringConcatenate {S : Type} {C : Type} [StringLike S C] (list : List S) (se
     else
       (StringLike.intercalate (separator.getD StringLike.empty) list)
 
-/-- Compiled from `infra.bs`:L1582. -/
+/-- Compiled from `infra.bs`:L1597. -/
 inductive Singleton where
   | allowed
   | blocked
@@ -485,7 +485,7 @@ inductive Singleton where
   | success
   deriving DecidableEq, Repr
 
-/-- Compiled from `infra.bs`:L1695 (`#list-extend`). -/
+/-- Compiled from `infra.bs`:L1710 (`#list-extend`). -/
 def listExtend {α : Type} (A : List α) (B : List α) : List α :=
   let forRes_3 := Bikeshed2Lean.forEachLoop (B) (fun item A_1 =>
     let A_2 := Infra.listAppend A_1 item
@@ -496,7 +496,7 @@ def listExtend {α : Type} (A : List α) (B : List α) : List α :=
   | .ok A_4 =>
     A_4
 
-/-- Compiled from `infra.bs`:L1727 (`#list-remove`). -/
+/-- Compiled from `infra.bs`:L1742 (`#list-remove`). -/
 def listRemove {α : Type} (list : List α) (condition : α → Bool) : Bool :=
   let sizeBefore := (Infra.listSize list)
   let list_1 := list.filter (fun x => !(condition x))
@@ -505,11 +505,11 @@ def listRemove {α : Type} (list : List α) (condition : α → Bool) : Bool :=
   else
     false
 
-/-- Compiled from `infra.bs`:L1762 (`#list-get-the-indices`). -/
+/-- Compiled from `infra.bs`:L1777 (`#list-get-the-indices`). -/
 def listIndices {α : Type} (list : List α) : OrderedSet Nat :=
   (Infra.rangeExclusive 0 (Infra.listSize list))
 
-/-- Compiled from `infra.bs`:L1772 (`#list-slice`). -/
+/-- Compiled from `infra.bs`:L1787 (`#list-slice`). -/
 def listSlice {α : Type} [Inhabited α] (list : List α) (from_ : Nat := 0) (to : Nat := list.length) : List α :=
   let slice := []
   let forRes_3 := Bikeshed2Lean.forEachLoop ((Infra.rangeExclusive from_ to)) (fun i slice_1 =>
@@ -521,7 +521,7 @@ def listSlice {α : Type} [Inhabited α] (list : List α) (from_ : Nat := 0) (to
   | .ok slice_4 =>
     slice_4
 
-/-- Compiled from `infra.bs`:L1794 (`#list-has-duplicates`). -/
+/-- Compiled from `infra.bs`:L1809 (`#list-has-duplicates`). -/
 def listHasDuplicates {α : Type} [BEq α] (list : List α) : Bool :=
   let seenItems := []
   let forRes_3 := Bikeshed2Lean.forEachLoop (list) (fun item seenItems_1 =>
@@ -536,11 +536,11 @@ def listHasDuplicates {α : Type} [BEq α] (list : List α) : Bool :=
   | .ok _ =>
     false
 
-/-- Compiled from `infra.bs`:L1813 (`#list-clone`). -/
+/-- Compiled from `infra.bs`:L1828 (`#list-clone`). -/
 def listClone {α : Type} [Inhabited α] (list : List α) : List α :=
   (listSlice list)
 
-/-- Compiled from `infra.bs`:L1825 (`#list-reverse`). -/
+/-- Compiled from `infra.bs`:L1840 (`#list-reverse`). -/
 def listReverse {α : Type} (list : List α) : List α :=
   let reversed := []
   let forRes_3 := Bikeshed2Lean.forEachLoop (list) (fun item reversed_1 =>
@@ -552,15 +552,15 @@ def listReverse {α : Type} (list : List α) : List α :=
   | .ok reversed_4 =>
     reversed_4
 
-/-- Compiled from `infra.bs`:L1863 (`#stack-push`). -/
+/-- Compiled from `infra.bs`:L1878 (`#stack-push`). -/
 def stackPush {α : Type} (xs : Stack α) (item : α) : List α :=
   Infra.listAppend xs item
 
-/-- Compiled from `infra.bs`:L1882 (`#queue-enqueue`). -/
+/-- Compiled from `infra.bs`:L1897 (`#queue-enqueue`). -/
 def queueEnqueue {α : Type} (xs : Queue α) (item : α) : List α :=
   Infra.listAppend xs item
 
-/-- Compiled from `infra.bs`:L1912 (`#set-append`). -/
+/-- Compiled from `infra.bs`:L1927 (`#set-append`). -/
 def setAppend {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) : OrderedSet α :=
   if (set_.contains item) then
     set_
@@ -568,7 +568,7 @@ def setAppend {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) : OrderedS
     let set__1 := Infra.listAppend set_ item
     set__1
 
-/-- Compiled from `infra.bs`:L1903 (`#set-create`). -/
+/-- Compiled from `infra.bs`:L1918 (`#set-create`). -/
 def setCreate {α : Type} [BEq α] (input : List α) : OrderedSet α :=
   let result := []
   let forRes_3 := Bikeshed2Lean.forEachLoop (input) (fun item result_1 =>
@@ -580,7 +580,7 @@ def setCreate {α : Type} [BEq α] (input : List α) : OrderedSet α :=
   | .ok result_4 =>
     result_4
 
-/-- Compiled from `infra.bs`:L1920 (`#set-extend`). -/
+/-- Compiled from `infra.bs`:L1935 (`#set-extend`). -/
 def setExtend {α : Type} [BEq α] (A : OrderedSet α) (B : List α) : OrderedSet α :=
   let forRes_3 := Bikeshed2Lean.forEachLoop (B) (fun item A_1 =>
     let A_2 := setAppend A_1 item
@@ -591,7 +591,7 @@ def setExtend {α : Type} [BEq α] (A : OrderedSet α) (B : List α) : OrderedSe
   | .ok A_4 =>
     A_4
 
-/-- Compiled from `infra.bs`:L1923 (`#set-prepend`). -/
+/-- Compiled from `infra.bs`:L1938 (`#set-prepend`). -/
 def setPrepend {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) : OrderedSet α :=
   if (set_.contains item) then
     set_
@@ -599,7 +599,7 @@ def setPrepend {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) : Ordered
     let set__1 := ((item) :: set_)
     set__1
 
-/-- Compiled from `infra.bs`:L1932 (`#set-replace`). -/
+/-- Compiled from `infra.bs`:L1947 (`#set-replace`). -/
 def setReplace {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) (replacement : α) : OrderedSet α :=
   let result := []
   let replaced := false
@@ -620,19 +620,19 @@ def setReplace {α : Type} [BEq α] (set_ : OrderedSet α) (item : α) (replacem
   | .ok (_, result_8) =>
     result_8
 
-/-- Compiled from `infra.bs`:L1974 (`#set-subset`). -/
+/-- Compiled from `infra.bs`:L1989 (`#set-subset`). -/
 def isSetSubset {α : Type} [BEq α] (set_ : OrderedSet α) (superset : OrderedSet α) : Bool :=
   (set_).all (fun item => (superset.contains item))
 
-/-- Compiled from `infra.bs`:L1975 (`#set-superset`). -/
+/-- Compiled from `infra.bs`:L1990 (`#set-superset`). -/
 def isSetSuperset {α : Type} [BEq α] (superset : OrderedSet α) (set_ : OrderedSet α) : Bool :=
   isSetSubset set_ superset
 
-/-- Compiled from `infra.bs`:L1982 (`#set-unordered-equal`). -/
+/-- Compiled from `infra.bs`:L1997 (`#set-unordered-equal`). -/
 def isSetUnorderedEqual {α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α) : Bool :=
   (isSetSubset A B) && (isSetSuperset A B)
 
-/-- Compiled from `infra.bs`:L1989 (`#set-intersection`). -/
+/-- Compiled from `infra.bs`:L2004 (`#set-intersection`). -/
 def setIntersection {α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α) : OrderedSet α :=
   let set_ := []
   let forRes_3 := Bikeshed2Lean.forEachLoop (A) (fun item set__1 =>
@@ -647,7 +647,7 @@ def setIntersection {α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α)
   | .ok set__4 =>
     set__4
 
-/-- Compiled from `infra.bs`:L1993 (`#set-union`). -/
+/-- Compiled from `infra.bs`:L2008 (`#set-union`). -/
 def setUnion {α : Type} [BEq α] [Inhabited α] (A : OrderedSet α) (B : OrderedSet α) : OrderedSet α :=
   let set_ := (listClone A)
   let forRes_3 := Bikeshed2Lean.forEachLoop (B) (fun item set__1 =>
@@ -659,7 +659,7 @@ def setUnion {α : Type} [BEq α] [Inhabited α] (A : OrderedSet α) (B : Ordere
   | .ok set__4 =>
     set__4
 
-/-- Compiled from `infra.bs`:L1997 (`#set-difference`). -/
+/-- Compiled from `infra.bs`:L2012 (`#set-difference`). -/
 def setDifference {α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α) : OrderedSet α :=
   let set_ := []
   let forRes_3 := Bikeshed2Lean.forEachLoop (A) (fun item set__1 =>
@@ -674,22 +674,22 @@ def setDifference {α : Type} [BEq α] (A : OrderedSet α) (B : OrderedSet α) :
   | .ok set__4 =>
     set__4
 
-/-- Compiled from `infra.bs`:L2043 (`#map-get`). -/
+/-- Compiled from `infra.bs`:L2058 (`#map-get`). -/
 def mapGet {κ : Type} {ν : Type} [BEq κ] (map : OrderedMap κ ν) (key : κ) (default : Option ν := none) : Option ν :=
   if (!(map.any (fun e => e.1 == key))) && (default.isSome) then
     default
   else
     ((map.find? (fun e => e.1 == key)).map Prod.snd)
 
-/-- Compiled from `infra.bs`:L2099 (`#map-size`). -/
+/-- Compiled from `infra.bs`:L2114 (`#map-size`). -/
 def mapSize {κ : Type} {ν : Type} (map : OrderedMap κ ν) : Nat :=
   (Infra.listSize (Infra.mapKeys map))
 
-/-- Compiled from `infra.bs`:L2102 (`#map-is-empty`). -/
+/-- Compiled from `infra.bs`:L2117 (`#map-is-empty`). -/
 def mapIsEmpty {κ : Type} {ν : Type} (map : OrderedMap κ ν) : Bool :=
   ((mapSize map) == 0)
 
-/-- Compiled from `infra.bs`:L2110 (`#map-clone`). -/
+/-- Compiled from `infra.bs`:L2125 (`#map-clone`). -/
 def mapClone {κ : Type} {ν : Type} [BEq κ] (map : OrderedMap κ ν) : OrderedMap κ ν :=
   let clone := []
   let forMapRes_3 := Bikeshed2Lean.forEachLoop (map) (fun (key, value) clone_1 =>
@@ -701,27 +701,27 @@ def mapClone {κ : Type} {ν : Type} [BEq κ] (map : OrderedMap κ ν) : Ordered
   | .ok clone_4 =>
     clone_4
 
-/-- Compiled from `infra.bs`:L2544 (`#html-namespace`). -/
+/-- Compiled from `infra.bs`:L2559 (`#html-namespace`). -/
 def htmlNamespace : String :=
   "http://www.w3.org/1999/xhtml"
 
-/-- Compiled from `infra.bs`:L2546 (`#mathml-namespace`). -/
+/-- Compiled from `infra.bs`:L2561 (`#mathml-namespace`). -/
 def mathmlNamespace : String :=
   "http://www.w3.org/1998/Math/MathML"
 
-/-- Compiled from `infra.bs`:L2548 (`#svg-namespace`). -/
+/-- Compiled from `infra.bs`:L2563 (`#svg-namespace`). -/
 def svgNamespace : String :=
   "http://www.w3.org/2000/svg"
 
-/-- Compiled from `infra.bs`:L2550 (`#xlink-namespace`). -/
+/-- Compiled from `infra.bs`:L2565 (`#xlink-namespace`). -/
 def xlinkNamespace : String :=
   "http://www.w3.org/1999/xlink"
 
-/-- Compiled from `infra.bs`:L2552 (`#xml-namespace`). -/
+/-- Compiled from `infra.bs`:L2567 (`#xml-namespace`). -/
 def xmlNamespace : String :=
   "http://www.w3.org/XML/1998/namespace"
 
-/-- Compiled from `infra.bs`:L2554 (`#xmlns-namespace`). -/
+/-- Compiled from `infra.bs`:L2569 (`#xmlns-namespace`). -/
 def xmlnsNamespace : String :=
   "http://www.w3.org/2000/xmlns/"
 
