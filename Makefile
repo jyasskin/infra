@@ -29,6 +29,9 @@ BIKESHED ?= bikeshed
 BIKESHED2LEAN ?= bikeshed2lean
 GENERATED ?= lean/Infra/Generated.lean
 MANIFEST ?= lean/infra.lean-manifest.json
+CHALLENGE ?= lean/Infra/Challenge.lean
+COMPARATOR_CONFIG ?= lean/comparator.json
+COMPARATOR_FLAGS ?=
 
 .PHONY: generate check-generated verify-proof check
 generate: infra.bs
@@ -36,6 +39,8 @@ generate: infra.bs
 		--input infra.bs \
 		--output $(GENERATED) \
 		--manifest-out $(MANIFEST) \
+		--challenge-out $(CHALLENGE) \
+		--comparator-out $(COMPARATOR_CONFIG) \
 		--text-macro "COMMIT-SHA LOCAL-COPY"
 
 check-generated: infra.bs
@@ -43,14 +48,16 @@ check-generated: infra.bs
 		--input infra.bs \
 		--output $(GENERATED) \
 		--manifest-out $(MANIFEST) \
+		--challenge-out $(CHALLENGE) \
+		--comparator-out $(COMPARATOR_CONFIG) \
 		--text-macro "COMMIT-SHA LOCAL-COPY" \
 		--check
 
 verify-proof: check-generated
-	$(LAKE) --dir lean build 2>&1 | tee /tmp/infra-lake-build.log && ! grep -E '^warning: (Infra/|Infra\.lean|VerifyAxioms\.lean|InfraTests\.lean)' /tmp/infra-lake-build.log && rm -f /tmp/infra-lake-build.log
-	$(LAKE) --dir lean env lean lean/VerifyAxioms.lean > /tmp/infra-verify-axioms.out && cat /tmp/infra-verify-axioms.out && ! grep -qE 'sorryAx|Lean\.ofReduceBool' /tmp/infra-verify-axioms.out && rm -f /tmp/infra-verify-axioms.out
+	$(LAKE) --dir lean build 2>&1 | tee /tmp/infra-lake-build.log && ! grep -E '^warning: (Infra/|Infra\.lean|InfraTests\.lean)' /tmp/infra-lake-build.log && rm -f /tmp/infra-lake-build.log
+	cd lean && $(LAKE) comparator $(COMPARATOR_FLAGS)
 	$(LAKE) --dir lean exe infra_tests
-	! grep -rnE '\b(sorry|admit|native_decide|partial)\b' lean/Infra/ lean/Infra.lean lean/VerifyAxioms.lean lean/InfraTests.lean
+	! grep -rnE '\b(sorry|admit|native_decide|partial)\b' --exclude='Challenge.lean' lean/Infra/ lean/Infra.lean lean/InfraTests.lean
 	$(BIKESHED) --no-update --die-on warning --print plain spec infra.bs /tmp/infra-verify-proof.html --md-Text-Macro="COMMIT-SHA LOCAL-COPY" && rm -f /tmp/infra-verify-proof.html
 
 check: verify-proof

@@ -1101,7 +1101,7 @@ range U+0000 NULL to U+00FF (ÿ), inclusive.
 <p>A <dfn export lean-name="isScalarValueString" lean-value-type="String">scalar value string</dfn> is a <a>string</a> whose <a>code points</a> are all
 <a>scalar values</a>.
 
-Theorem: Every <a>ASCII string</a> is an <a>isomorphic string</a>.
+<p class=theorem lean>Every <a>ASCII string</a> is an <a>isomorphic string</a>.
 
 <p class=note>A <a>scalar value string</a> is useful for any kind of I/O or other kind of operation
 where <a>UTF-8 encode</a> comes into play.
@@ -1348,7 +1348,7 @@ from <var>start</var> to the end of a <a>string</a> <var>string</var> is the
 the <a for="code point">values</a> of <var>input</var>'s <a>code points</a>, in the same order.
 </div>
 
-Theorem: <a>Isomorphic decode</a> and <a>isomorphic encode</a> are mutual inverses:
+<p class=theorem lean><a>Isomorphic decode</a> and <a>isomorphic encode</a> are mutual inverses:
 <a>isomorphic encoding</a> the <a>isomorphic decoding</a> of any <a>byte sequence</a> returns that <a>byte sequence</a>,
 and <a>isomorphic decoding</a> the <a>isomorphic encoding</a> of any <a>isomorphic string</a> returns that <a>isomorphic string</a>.
 
@@ -1360,7 +1360,7 @@ the <a>string</a> with their corresponding <a>code point</a> in <a>ASCII lower a
 <p>To <dfn export lean-elem-fn="asciiUpperChar" lean-params="{S C : Type} [StringLike S C] [CharLike C] (s : S)">ASCII uppercase</dfn> a <a>string</a>, replace all <a>ASCII lower alphas</a> in
 the <a>string</a> with their corresponding <a>code point</a> in <a>ASCII upper alpha</a>.
 
-Theorem: Applying <a>ASCII lowercase</a> or <a>ASCII uppercase</a> to an <a>ASCII string</a> returns an <a>ASCII string</a>.
+<p class=theorem lean>Applying <a>ASCII lowercase</a> or <a>ASCII uppercase</a> to an <a>ASCII string</a> returns an <a>ASCII string</a>.
 
 <p>A <a>string</a> <var>A</var> is an <dfn export lean-name="isASCIICaseInsensitive" lean-params="{S C : Type} [StringLike S C] [CharLike C] (A : S) (B : S)">ASCII case-insensitive</dfn> match for a
 <a>string</a> <var>B</var>, if the <a>ASCII lowercase</a> of <var>A</var> is the
@@ -1387,7 +1387,7 @@ for <var>input</var>.
 </ol>
 </div>
 
-Theorem: Applying <a>ASCII encode</a> to any <a>ASCII string</a> returns a <a>byte sequence</a> whose <a>bytes</a> are all <a>ASCII bytes</a>.
+<p class=theorem lean>Applying <a>ASCII encode</a> to any <a>ASCII string</a> returns a <a>byte sequence</a> whose <a>bytes</a> are all <a>ASCII bytes</a>.
 Furthermore, <a>ASCII encode</a> and <a>ASCII decode</a> are mutual inverses between <a>ASCII strings</a> and <a>byte sequences</a> whose <a>bytes</a> are all <a>ASCII bytes</a>.
 
 <hr>
@@ -1407,7 +1407,7 @@ of one or more consecutive <a>code points</a> that are <a>ASCII whitespace</a> i
 with a single U+0020 SPACE <a>code point</a>, and then remove any leading and trailing
 <a>ASCII whitespace</a> from that string.
 
-Theorem: Applying <a>strip newlines</a>, <a>normalize newlines</a>, <a>strip leading and trailing ASCII whitespace</a>, or <a>strip and collapse ASCII whitespace</a> to an <a>ASCII string</a> returns an <a>ASCII string</a>.
+<p class=theorem lean>Applying <a>strip newlines</a>, <a>normalize newlines</a>, <a>strip leading and trailing ASCII whitespace</a>, or <a>strip and collapse ASCII whitespace</a> to an <a>ASCII string</a> returns an <a>ASCII string</a>.
 
 <hr>
 
@@ -1488,7 +1488,7 @@ a <a>string</a> <var>input</var>, given a <dfn export for="string" lean-kind="ty
 <a lt="split on commas">for commas</a> below, which are both more lenient in various ways involving
 interspersed <a>ASCII whitespace</a>.
 
-Theorem: Applying <a>strictly split</a> to an <a>ASCII string</a> on any delimiter <a>scalar value</a> returns a <a>list</a> of <a>ASCII strings</a>.
+<p class=theorem lean>Applying <a>strictly split</a> to an <a>ASCII string</a> on any delimiter <a>scalar value</a> returns a <a>list</a> of <a>ASCII strings</a>.
 
 <p>To <dfn export lt="split on ASCII whitespace|split a string on ASCII whitespace" lean-params="{S C : Type} [StringLike S C] [CharLike C] (input : S)" lean-ret="List S">split a
 <a>string</a> <var>input</var> on ASCII whitespace</dfn>:

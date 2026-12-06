@@ -107,6 +107,11 @@ private theorem mem_collectWhile {α : Type} (p : α → Bool) (xs : List α) (p
 
 /-! ## `ASCIIString` Preservation Proofs (on `String`) -/
 
+/-- Every `ASCII string` is an `isomorphic string`. -/
+public theorem isIsomorphicString_of_isASCIIString (s : String) (h : isASCIIString s = true) :
+    isIsomorphicString s = true :=
+  (ASCIIString.toIsomorphic ⟨s, h⟩).valid
+
 public theorem isASCIIString_asciiLowercase (s : String) (h : isASCIIString s = true) :
     isASCIIString (asciiLowercase s) = true := by
   simp only [isASCIIString, asciiLowercase, StringLike.toChars_string, StringLike.ofChars_string,

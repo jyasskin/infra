@@ -1,6 +1,6 @@
 name = "Infra"
 version = "0.1.0"
-defaultTargets = ["Infra", "VerifyAxioms", "InfraTests", "infra_tests"]
+defaultTargets = ["Infra", "InfraTests", "infra_tests"]
 
 [[require]]
 name = "Bikeshed2Lean"
@@ -10,9 +10,6 @@ subDir = "lean"
 
 [[lean_lib]]
 name = "Infra"
-
-[[lean_lib]]
-name = "VerifyAxioms"
 
 [[lean_lib]]
 name = "InfraTests"

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Infra.Challenge",
+  "solution_module": "Infra.Solution",
+  "theorem_names": [
+    "Infra.isIsomorphicString_of_isASCIIString",
+    "Infra.isomorphicEncode_isomorphicDecode",
+    "Infra.isomorphicDecode_isomorphicEncode",
+    "Infra.isASCIIString_asciiLowercase",
+    "Infra.isASCIIString_asciiUppercase",
+    "Infra.asciiEncode_all_isASCIIByte",
+    "Infra.asciiDecode_asciiEncode",
+    "Infra.asciiEncode_asciiDecode",
+    "Infra.isASCIIString_stripNewlines",
+    "Infra.isASCIIString_normalizeNewlines",
+    "Infra.isASCIIString_stripLeadingAndTrailingASCIIWhitespace",
+    "Infra.isASCIIString_stripAndCollapseASCIIWhitespace",
+    "Infra.isASCIIString_strictlySplit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -18,6 +18,11 @@ public section
 
 /-! ## `ASCIIString` Preservation Theorems (on `String`) -/
 
+/-- Every `ASCII string` is an `isomorphic string`. -/
+theorem isIsomorphicString_of_isASCIIString (s : String) (h : isASCIIString s = true) :
+    isIsomorphicString s = true :=
+  Infra.Proofs.isIsomorphicString_of_isASCIIString s h
+
 @[simp] theorem isASCIIString_asciiLowercase (s : String) (h : isASCIIString s = true) :
     isASCIIString (asciiLowercase s) = true :=
   Infra.Proofs.isASCIIString_asciiLowercase s h
