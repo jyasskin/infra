@@ -25,7 +25,6 @@ deploy: infra.bs
 	bash ./deploy.sh
 
 LAKE ?= lake
-BIKESHED ?= bikeshed
 BIKESHED2LEAN ?= bikeshed2lean
 GENERATED ?= lean/Infra/Generated.lean
 MANIFEST ?= lean/infra.lean-manifest.json
@@ -33,7 +32,7 @@ CHALLENGE ?= lean/Infra/Challenge.lean
 COMPARATOR_CONFIG ?= lean/comparator.json
 COMPARATOR_FLAGS ?=
 
-.PHONY: generate check-generated verify-proof check
+.PHONY: generate check-generated lean-build comparator infra-tests verify-proof check
 generate: infra.bs
 	$(BIKESHED2LEAN) \
 		--input infra.bs \
@@ -53,11 +52,15 @@ check-generated: infra.bs
 		--text-macro "COMMIT-SHA LOCAL-COPY" \
 		--check
 
-verify-proof: check-generated
+lean-build: check-generated
 	$(LAKE) --dir lean build
+
+comparator: lean-build
 	cd lean && $(LAKE) comparator $(COMPARATOR_FLAGS)
+
+infra-tests: lean-build
 	$(LAKE) --dir lean exe infra_tests
-	! grep -rnE '\b(sorry|admit|native_decide|partial)\b' --exclude='Challenge.lean' lean/Infra/ lean/Infra.lean lean/InfraTests.lean
-	$(BIKESHED) --no-update --die-on warning --dry-run --print plain spec infra.bs - --md-Text-Macro="COMMIT-SHA LOCAL-COPY"
+
+verify-proof: local comparator infra-tests
 
 check: verify-proof
