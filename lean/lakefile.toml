@@ -1,6 +1,7 @@
 name = "Infra"
 version = "0.1.0"
 defaultTargets = ["Infra", "InfraTests", "infra_tests"]
+leanOptions = { warningAsError = true }
 
 [[require]]
 name = "Bikeshed2Lean"
